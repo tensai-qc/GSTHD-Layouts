@@ -2,6 +2,30 @@
   "version": 1,
   "layouts": [
     {
+      "path": "Layouts/Tensai/Dungeons.json"
+    },
+    {
+      "path": "Layouts/Tensai/League S10.json"
+    },
+    {
+      "path": "Layouts/Tensai/Mentor.json"
+    },
+    {
+      "path": "Layouts/Tensai/RSL.json"
+    },
+    {
+      "path": "Layouts/Tensai/S10.json"
+    },
+    {
+      "path": "Layouts/Tensai/S9.json"
+    },
+    {
+      "path": "Layouts/Tensai/Scrubs S8.json"
+    },
+    {
+      "path": "Layouts/Tensai/ToT S2.json"
+    },
+    {
       "path": "Layouts/Full OoT.json"
     }
   ]

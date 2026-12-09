@@ -1,0 +1,197 @@
+{
+	"AppSize": {
+		"Width": "538",
+		"Height": "250",
+		"BackgroundColor": "#1e1e1e",
+		"DefaultDungeonNames": {
+			"TextCollection": [
+				"????",
+				"FREE",
+				"DEKU",
+				"DC",
+				"JABU",
+				"FOREST",
+				"FIRE",
+				"WATER",
+				"SHADOW",
+				"SPIRIT"
+			],
+			"DefaultValue": "0"
+		},
+		"DefaultItems": {
+			"Size": "74, 15",
+			"Visible": "true"
+		},
+		"DefaultPanelWoth": {
+			"Visible": "true",
+			"BackColor": "48, 48, 48",
+			"Width": "162",
+			"Height": "24",
+			"NbMaxRows": "1",
+			"IsScrollable": "false",
+			"TextBoxBackColor": "64,64,64",
+			"TextBoxFontName": "Calibri",
+			"TextBoxFontSize": "10",
+			"TextBoxFontStyle": "Bold",
+			"TextBoxHeight": "24",
+			"LabelColor": "White",
+			"LabelBackColor": "#1e1e1e",
+			"LabelFontName": "Calibri",
+			"LabelFontSize": "9",
+			"LabelFontStyle": "Bold",
+			"LabelHeight": "24",
+			"GossipStoneCount": 0,
+			"GossipStoneSize": "30, 30",
+			"GossipStoneImageCollection": [],
+			"PathGoalImageCollection": [],
+			"PathGoalCount": 0
+		}
+	},
+	"Items": [
+		{
+			"Name": "Deku",
+			"X": "12",
+			"Y": "12",
+			"ImageCollection": [
+				"dungeons/deku.png"
+			]
+		},
+		{
+			"Name": "DC",
+			"X": "12",
+			"Y": "42",
+			"ImageCollection": [
+				"dungeons/dc.png"
+			]
+		},
+		{
+			"Name": "Jabu",
+			"X": "12",
+			"Y": "72",
+			"ImageCollection": [
+				"dungeons/jabu.png"
+			]
+		},
+		{
+			"Name": "Forest",
+			"X": "12",
+			"Y": "102",
+			"ImageCollection": [
+				"dungeons/forest.png"
+			]
+		},
+		{
+			"Name": "Fire",
+			"X": "12",
+			"Y": "132",
+			"ImageCollection": [
+				"dungeons/fire.png"
+			]
+		},
+		{
+			"Name": "Water",
+			"X": "260",
+			"Y": "12",
+			"ImageCollection": [
+				"dungeons/water.png"
+			]
+		},
+		{
+			"Name": "Shadow",
+			"X": "260",
+			"Y": "42",
+			"ImageCollection": [
+				"dungeons/shadow.png"
+			]
+		},
+		{
+			"Name": "Spirit",
+			"X": "260",
+			"Y": "72",
+			"ImageCollection": [
+				"dungeons/spirit.png"
+			]
+		},
+		{
+			"Name": "BoTW",
+			"X": "260",
+			"Y": "102",
+			"ImageCollection": [
+				"dungeons/botw.png"
+			]
+		},
+		{
+			"Name": "Ice",
+			"X": "260",
+			"Y": "132",
+			"ImageCollection": [
+				"dungeons/ice.png"
+			]
+		},
+		{
+			"Name": "GTG",
+			"X": "260",
+			"Y": "162",
+			"ImageCollection": [
+				"dungeons/gtg.png"
+			]
+		}
+	],
+	"PanelWoth": [
+		{
+			"Name": "DekuERPanel",
+			"X": "92",
+			"Y": "8"
+		},
+		{
+			"Name": "DCERPanel",
+			"X": "92",
+			"Y": "38"
+		},
+		{
+			"Name": "JabuERPanel",
+			"X": "92",
+			"Y": "68"
+		},
+		{
+			"Name": "ForestERPanel",
+			"X": "92",
+			"Y": "98"
+		},
+		{
+			"Name": "FireERPanel",
+			"X": "92",
+			"Y": "128"
+		},
+		{
+			"Name": "WaterERPanel",
+			"X": "340",
+			"Y": "8"
+		},
+		{
+			"Name": "ShadowERPanel",
+			"X": "340",
+			"Y": "38"
+		},
+		{
+			"Name": "SpiritERPanel",
+			"X": "340",
+			"Y": "68"
+		},
+		{
+			"Name": "BoTWtERPanel",
+			"X": "340",
+			"Y": "98"
+		},
+		{
+			"Name": "IceERPanel",
+			"X": "340",
+			"Y": "128"
+		},
+		{
+			"Name": "GTGERPanel",
+			"X": "340",
+			"Y": "158"
+		}
+	]
+}
