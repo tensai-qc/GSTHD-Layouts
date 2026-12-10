@@ -1,6 +1,7 @@
 {
 	"Sometimes": "Hints/tensai_league_s10",
   "AppSize": {
+    "DefaultPathGoalCount": 1,
     "Width": "364",
     "Height": "634",
     "BackgroundColor": "0, 0, 0"
@@ -13,15 +14,15 @@
       "Size": "32, 25",
       "Visible": "false",
       "ImageCollection": [
-        "bosses/unknown_32x24.png",
-        "bosses/gohma_32x24.png",
-        "bosses/dodongo_32x24.png",
-        "bosses/barinade_32x24.png",
-        "bosses/pg2_32x24.png",
-        "bosses/volvagia_32x24.png",
-        "bosses/morpha_32x24.png",
-        "bosses/twinrova_32x24.png",
-        "bosses/bongo_32x24.png"
+        "Bosses/unknown_32x24.png",
+        "Bosses/gohma_32x24.png",
+        "Bosses/dodongo_32x24.png",
+        "Bosses/barinade_32x24.png",
+        "Bosses/pg2_32x24.png",
+        "Bosses/volvagia_32x24.png",
+        "Bosses/morpha_32x24.png",
+        "Bosses/twinrova_32x24.png",
+        "Bosses/bongo_32x24.png"
       ]
     },
     {
@@ -31,15 +32,15 @@
       "Size": "32, 25",
       "Visible": "false",
       "ImageCollection": [
-        "bosses/unknown_32x24.png",
-        "bosses/gohma_32x24.png",
-        "bosses/dodongo_32x24.png",
-        "bosses/barinade_32x24.png",
-        "bosses/pg2_32x24.png",
-        "bosses/volvagia_32x24.png",
-        "bosses/morpha_32x24.png",
-        "bosses/twinrova_32x24.png",
-        "bosses/bongo_32x24.png"
+        "Bosses/unknown_32x24.png",
+        "Bosses/gohma_32x24.png",
+        "Bosses/dodongo_32x24.png",
+        "Bosses/barinade_32x24.png",
+        "Bosses/pg2_32x24.png",
+        "Bosses/volvagia_32x24.png",
+        "Bosses/morpha_32x24.png",
+        "Bosses/twinrova_32x24.png",
+        "Bosses/bongo_32x24.png"
       ]
     },
     {
@@ -49,15 +50,15 @@
       "Size": "32, 25",
       "Visible": "false",
       "ImageCollection": [
-        "bosses/unknown_32x24.png",
-        "bosses/gohma_32x24.png",
-        "bosses/dodongo_32x24.png",
-        "bosses/barinade_32x24.png",
-        "bosses/pg2_32x24.png",
-        "bosses/volvagia_32x24.png",
-        "bosses/morpha_32x24.png",
-        "bosses/twinrova_32x24.png",
-        "bosses/bongo_32x24.png"
+        "Bosses/unknown_32x24.png",
+        "Bosses/gohma_32x24.png",
+        "Bosses/dodongo_32x24.png",
+        "Bosses/barinade_32x24.png",
+        "Bosses/pg2_32x24.png",
+        "Bosses/volvagia_32x24.png",
+        "Bosses/morpha_32x24.png",
+        "Bosses/twinrova_32x24.png",
+        "Bosses/bongo_32x24.png"
       ]
     },
     {
@@ -67,15 +68,15 @@
       "Size": "32, 25",
       "Visible": "false",
       "ImageCollection": [
-        "bosses/unknown_32x24.png",
-        "bosses/gohma_32x24.png",
-        "bosses/dodongo_32x24.png",
-        "bosses/barinade_32x24.png",
-        "bosses/pg2_32x24.png",
-        "bosses/volvagia_32x24.png",
-        "bosses/morpha_32x24.png",
-        "bosses/twinrova_32x24.png",
-        "bosses/bongo_32x24.png"
+        "Bosses/unknown_32x24.png",
+        "Bosses/gohma_32x24.png",
+        "Bosses/dodongo_32x24.png",
+        "Bosses/barinade_32x24.png",
+        "Bosses/pg2_32x24.png",
+        "Bosses/volvagia_32x24.png",
+        "Bosses/morpha_32x24.png",
+        "Bosses/twinrova_32x24.png",
+        "Bosses/bongo_32x24.png"
       ]
     },
     {
@@ -85,15 +86,15 @@
       "Size": "32, 25",
       "Visible": "false",
       "ImageCollection": [
-        "bosses/unknown_32x24.png",
-        "bosses/gohma_32x24.png",
-        "bosses/dodongo_32x24.png",
-        "bosses/barinade_32x24.png",
-        "bosses/pg2_32x24.png",
-        "bosses/volvagia_32x24.png",
-        "bosses/morpha_32x24.png",
-        "bosses/twinrova_32x24.png",
-        "bosses/bongo_32x24.png"
+        "Bosses/unknown_32x24.png",
+        "Bosses/gohma_32x24.png",
+        "Bosses/dodongo_32x24.png",
+        "Bosses/barinade_32x24.png",
+        "Bosses/pg2_32x24.png",
+        "Bosses/volvagia_32x24.png",
+        "Bosses/morpha_32x24.png",
+        "Bosses/twinrova_32x24.png",
+        "Bosses/bongo_32x24.png"
       ]
     },
     {
@@ -474,10 +475,10 @@
       "Visible": "true",
       "DragAndDropImageName": "",
       "ImageCollection": [
-        "zeldas-lullaby-bw_32x32.png",
-        "zeldas-lullaby_32x32.png"
+        "Songs/zeldas-lullaby-bw_32x32.png",
+        "Songs/zeldas-lullaby_32x32.png"
       ],
-      "TinyImageCollection": ["prelude_16x16.png", "prelude_16x16.png"]
+      "TinyImageCollection": ["Songs/prelude_16x16.png", "Songs/prelude_16x16.png"]
     },
     {
       "Name": "EponasSong",
@@ -486,8 +487,8 @@
       "Size": "24, 20",
       "Visible": "true",
       "DragAndDropImageName": "",
-      "ImageCollection": ["epona-bw_32x32.png", "epona_32x32.png"],
-      "TinyImageCollection": ["no-song_16x16.png", "check-song_16x16.png"]
+      "ImageCollection": ["Songs/epona-bw_32x32.png", "Songs/epona_32x32.png"],
+      "TinyImageCollection": ["Songs/no-song_16x16.png", "Songs/check-song_16x16.png"]
     },
     {
       "Name": "SariasSong",
@@ -496,8 +497,8 @@
       "Size": "24, 20",
       "Visible": "true",
       "DragAndDropImageName": "",
-      "ImageCollection": ["saria-bw_32x32.png", "saria_32x32.png"],
-      "TinyImageCollection": ["no-song_16x16.png", "check-song_16x16.png"]
+      "ImageCollection": ["Songs/saria-bw_32x32.png", "Songs/saria_32x32.png"],
+      "TinyImageCollection": ["Songs/no-song_16x16.png", "Songs/check-song_16x16.png"]
     },
     {
       "Name": "SunsSong",
@@ -506,8 +507,8 @@
       "Size": "24, 20",
       "Visible": "true",
       "DragAndDropImageName": "",
-      "ImageCollection": ["suns-song-bw_32x32.png", "suns-song_32x32.png"],
-      "TinyImageCollection": ["no-song_16x16.png", "check-song_16x16.png"]
+      "ImageCollection": ["Songs/suns-song-bw_32x32.png", "Songs/suns-song_32x32.png"],
+      "TinyImageCollection": ["Songs/no-song_16x16.png", "Songs/check-song_16x16.png"]
     },
     {
       "Name": "SongOfTime",
@@ -517,10 +518,10 @@
       "Visible": "true",
       "DragAndDropImageName": "",
       "ImageCollection": [
-        "song-of-time-bw_32x32.png",
-        "song-of-time_32x32.png"
+        "Songs/song-of-time-bw_32x32.png",
+        "Songs/song-of-time_32x32.png"
       ],
-      "TinyImageCollection": ["no-song_16x16.png", "check-song_16x16.png"]
+      "TinyImageCollection": ["Songs/no-song_16x16.png", "Songs/check-song_16x16.png"]
     },
     {
       "Name": "SongOfStorms",
@@ -530,10 +531,10 @@
       "Visible": "true",
       "DragAndDropImageName": "",
       "ImageCollection": [
-        "song-of-storms-bw_32x32.png",
-        "song-of-storms_32x32.png"
+        "Songs/song-of-storms-bw_32x32.png",
+        "Songs/song-of-storms_32x32.png"
       ],
-      "TinyImageCollection": ["no-song_16x16.png", "check-song_16x16.png"]
+      "TinyImageCollection": ["Songs/no-song_16x16.png", "Songs/check-song_16x16.png"]
     },
     {
       "Name": "Minuet",
@@ -542,8 +543,8 @@
       "Size": "24, 20",
       "Visible": "true",
       "DragAndDropImageName": "",
-      "ImageCollection": ["minuet-bw_32x32.png", "minuet_32x32.png"],
-      "TinyImageCollection": ["no-song_16x16.png", "check-song_16x16.png"]
+      "ImageCollection": ["Songs/minuet-bw_32x32.png", "Songs/minuet_32x32.png"],
+      "TinyImageCollection": ["Songs/no-song_16x16.png", "Songs/check-song_16x16.png"]
     },
     {
       "Name": "Bolero",
@@ -552,8 +553,8 @@
       "Size": "24, 20",
       "Visible": "true",
       "DragAndDropImageName": "",
-      "ImageCollection": ["bolero-bw_32x32.png", "bolero_32x32.png"],
-      "TinyImageCollection": ["no-song_16x16.png", "check-song_16x16.png"]
+      "ImageCollection": ["Songs/bolero-bw_32x32.png", "Songs/bolero_32x32.png"],
+      "TinyImageCollection": ["Songs/no-song_16x16.png", "Songs/check-song_16x16.png"]
     },
     {
       "Name": "Serenade",
@@ -562,8 +563,8 @@
       "Size": "24, 20",
       "Visible": "true",
       "DragAndDropImageName": "",
-      "ImageCollection": ["serenade-bw_32x32.png", "serenade_32x32.png"],
-      "TinyImageCollection": ["no-song_16x16.png", "check-song_16x16.png"]
+      "ImageCollection": ["Songs/serenade-bw_32x32.png", "Songs/serenade_32x32.png"],
+      "TinyImageCollection": ["Songs/no-song_16x16.png", "Songs/check-song_16x16.png"]
     },
     {
       "Name": "Nocturne",
@@ -572,8 +573,8 @@
       "Size": "24, 20",
       "Visible": "true",
       "DragAndDropImageName": "",
-      "ImageCollection": ["nocturne-bw_32x32.png", "nocturne_32x32.png"],
-      "TinyImageCollection": ["no-song_16x16.png", "check-song_16x16.png"]
+      "ImageCollection": ["Songs/nocturne-bw_32x32.png", "Songs/nocturne_32x32.png"],
+      "TinyImageCollection": ["Songs/no-song_16x16.png", "Songs/check-song_16x16.png"]
     },
     {
       "Name": "Requiem",
@@ -582,8 +583,8 @@
       "Size": "24, 20",
       "Visible": "true",
       "DragAndDropImageName": "",
-      "ImageCollection": ["requiem-bw_32x32.png", "requiem_32x32.png"],
-      "TinyImageCollection": ["no-song_16x16.png", "check-song_16x16.png"]
+      "ImageCollection": ["Songs/requiem-bw_32x32.png", "Songs/requiem_32x32.png"],
+      "TinyImageCollection": ["Songs/no-song_16x16.png", "Songs/check-song_16x16.png"]
     },
     {
       "Name": "Prelude",
@@ -592,8 +593,8 @@
       "Size": "24, 20",
       "Visible": "true",
       "DragAndDropImageName": "",
-      "ImageCollection": ["prelude_32x32.png", "prelude_32x32.png"],
-      "TinyImageCollection": ["no-song_16x16.png", "check-song_16x16.png"]
+      "ImageCollection": ["Songs/prelude_32x32.png", "Songs/prelude_32x32.png"],
+      "TinyImageCollection": ["Songs/no-song_16x16.png", "Songs/check-song_16x16.png"]
     }
   ],
   "Medallions": [
@@ -604,8 +605,8 @@
       "Size": "32, 32",
       "Visible": "true",
       "ImageCollection": [
-        "green-medallion-bw_32x32.png",
-        "green-medallion_32x32.png"
+        "Medallions/green-medallion-bw_32x32.png",
+        "Medallions/green-medallion_32x32.png"
       ],
       "Label": {
         "TextCollection": [
@@ -631,8 +632,8 @@
       "Size": "32, 32",
       "Visible": "true",
       "ImageCollection": [
-        "red-medallion-bw_32x32.png",
-        "red-medallion_32x32.png"
+        "Medallions/red-medallion-bw_32x32.png",
+        "Medallions/red-medallion_32x32.png"
       ],
       "Label": {
         "TextCollection": [
@@ -658,8 +659,8 @@
       "Size": "32, 32",
       "Visible": "true",
       "ImageCollection": [
-        "blue-medallion-bw_32x32.png",
-        "blue-medallion_32x32.png"
+        "Medallions/blue-medallion-bw_32x32.png",
+        "Medallions/blue-medallion_32x32.png"
       ],
       "Label": {
         "TextCollection": [
@@ -685,8 +686,8 @@
       "Size": "32, 32",
       "Visible": "true",
       "ImageCollection": [
-        "purple-medallion-bw_32x32.png",
-        "purple-medallion_32x32.png"
+        "Medallions/purple-medallion-bw_32x32.png",
+        "Medallions/purple-medallion_32x32.png"
       ],
       "Label": {
         "TextCollection": [
@@ -712,8 +713,8 @@
       "Size": "32, 32",
       "Visible": "true",
       "ImageCollection": [
-        "orange-medallion-bw_32x32.png",
-        "orange-medallion_32x32.png"
+        "Medallions/orange-medallion-bw_32x32.png",
+        "Medallions/orange-medallion_32x32.png"
       ],
       "Label": {
         "TextCollection": [
@@ -739,8 +740,8 @@
       "Size": "32, 32",
       "Visible": "true",
       "ImageCollection": [
-        "yellow-medallion-bw_32x32.png",
-        "yellow-medallion_32x32.png"
+        "Medallions/yellow-medallion-bw_32x32.png",
+        "Medallions/yellow-medallion_32x32.png"
       ],
       "Label": {
         "TextCollection": [
@@ -766,8 +767,8 @@
       "Size": "24, 24",
       "Visible": "true",
       "ImageCollection": [
-        "kokiri-stone-bw_32x32.png",
-        "kokiri-stone_32x32.png"
+        "Medallions/kokiri-stone-bw_32x32.png",
+        "Medallions/kokiri-stone_32x32.png"
       ],
       "Label": {
         "TextCollection": [
@@ -792,7 +793,7 @@
       "Y": "160",
       "Size": "24, 24",
       "Visible": "true",
-      "ImageCollection": ["goron-stone-bw_32x32.png", "goron-stone_32x32.png"],
+      "ImageCollection": ["Medallions/goron-stone-bw_32x32.png", "Medallions/goron-stone_32x32.png"],
       "Label": {
         "TextCollection": [
           "FREE",
@@ -816,7 +817,7 @@
       "Y": "160",
       "Size": "24, 24",
       "Visible": "true",
-      "ImageCollection": ["zora-stone-bw_32x32.png", "zora-stone_32x32.png"],
+      "ImageCollection": ["Medallions/zora-stone-bw_32x32.png", "Medallions/zora-stone_32x32.png"],
       "Label": {
         "TextCollection": [
           "FREE",
@@ -842,7 +843,7 @@
       "Y": "217",
       "Size": "24, 24",
       "Visible": "true",
-      "ImageCollection": ["30-gold-skulltula_32x32.png"]
+      "ImageCollection": ["Hints/30-gold-skulltula_32x32.png"]
     },
     {
       "Name": "SkulltulasHint_40",
@@ -850,7 +851,7 @@
       "Y": "247",
       "Size": "24, 24",
       "Visible": "true",
-      "ImageCollection": ["40-gold-skulltula_32x32.png"]
+      "ImageCollection": ["Hints/40-gold-skulltula_32x32.png"]
     },
     {
       "Name": "SkulltulasHint_50",
@@ -858,7 +859,7 @@
       "Y": "277",
       "Size": "24, 24",
       "Visible": "true",
-      "ImageCollection": ["50-gold-skulltula_32x32.png"]
+      "ImageCollection": ["Hints/50-gold-skulltula_32x32.png"]
     },
     {
       "Name": "SkullMaskHint",
@@ -874,7 +875,7 @@
       "Y": "247",
       "Size": "24, 24",
       "Visible": "true",
-      "ImageCollection": ["biggoron_32x32.png"]
+      "ImageCollection": ["Hints/biggoron_32x32.png"]
     },
     {
       "Name": "FrogsHint",
@@ -882,7 +883,7 @@
       "Y": "277",
       "Size": "24, 24",
       "Visible": "true",
-      "ImageCollection": ["frogs_32x32.png"]
+      "ImageCollection": ["Hints/frogs_32x32.png"]
     },
     {
       "Name": "OoTHint",
@@ -898,7 +899,7 @@
       "Y": "306",
       "Size": "24, 24",
       "Visible": "true",
-      "ImageCollection": ["nocturne_32x32.png"]
+      "ImageCollection": ["Songs/nocturne_32x32.png"]
     },
     {
       "Name": "DMCScrubHint",
@@ -906,7 +907,7 @@
       "Y": "335",
       "Size": "24, 24",
       "Visible": "false",
-      "ImageCollection": ["scrub_32x32.png"]
+      "ImageCollection": ["Hints/scrub_32x32.png"]
     },
     {
       "Name": "AdultSpawn",
@@ -914,7 +915,7 @@
       "Y": "339",
       "Size": "24, 24",
       "Visible": "true",
-      "ImageCollection": ["link_face_adult.png"]
+      "ImageCollection": ["Hints/link-face-adult_32x32.png"]
     },
     {
       "Name": "ChildSpawn",
@@ -922,7 +923,7 @@
       "Y": "369",
       "Size": "24, 24",
       "Visible": "true",
-      "ImageCollection": ["link_face_young.png"]
+      "ImageCollection": ["Hints/link-face-young_32x32.png"]
     },
     {
       "Name": "DekuSkull",
@@ -930,7 +931,7 @@
       "Y": "369",
       "Size": "24, 24",
       "Visible": "true",
-      "ImageCollection": ["dtskull_32x32.png"]
+      "ImageCollection": ["Hints/dtskull_32x32.png"]
     }
   ],
   "GossipStones": [
@@ -943,7 +944,7 @@
       "ImageCollection": [
         "gossip-stone-bw_32x32.png",
         "sold-out_32x32.png",
-        "collected-skulltulas_32x32_v2.png"        
+        "collected-skulltulas-v2_32x32.png"        
       ]
     },
     {
@@ -955,7 +956,7 @@
       "ImageCollection": [
         "gossip-stone-bw_32x32.png",
         "sold-out_32x32.png",
-        "collected-skulltulas_32x32_v2.png"        
+        "collected-skulltulas-v2_32x32.png"        
       ]
     },
     {
@@ -967,7 +968,7 @@
       "ImageCollection": [
         "gossip-stone-bw_32x32.png",
         "sold-out_32x32.png",
-        "collected-skulltulas_32x32_v2.png"        
+        "collected-skulltulas-v2_32x32.png"        
       ]
     },
     {
@@ -979,7 +980,7 @@
       "ImageCollection": [
         "gossip-stone-bw_32x32.png",
         "sold-out_32x32.png",
-        "collected-skulltulas_32x32_v2.png"        
+        "collected-skulltulas-v2_32x32.png"        
       ]
     },
     {
@@ -991,7 +992,7 @@
       "ImageCollection": [
         "gossip-stone-bw_32x32.png",
         "sold-out_32x32.png",
-        "collected-skulltulas_32x32_v2.png"        
+        "collected-skulltulas-v2_32x32.png"        
       ]
     },
     {
@@ -1003,7 +1004,7 @@
       "ImageCollection": [
         "gossip-stone-bw_32x32.png",
         "sold-out_32x32.png",
-        "collected-skulltulas_32x32_v2.png"        
+        "collected-skulltulas-v2_32x32.png"        
       ]
     },
     {
@@ -1015,7 +1016,7 @@
       "ImageCollection": [
         "gossip-stone-bw_32x32.png",
         "sold-out_32x32.png",
-        "collected-skulltulas_32x32_v2.png"        
+        "collected-skulltulas-v2_32x32.png"        
       ]
     },
     {
@@ -1027,7 +1028,7 @@
       "ImageCollection": [
         "gossip-stone-bw_32x32.png",
         "sold-out_32x32.png",
-        "collected-skulltulas_32x32_v2.png"        
+        "collected-skulltulas-v2_32x32.png"        
       ]
     },
     {
@@ -1039,7 +1040,7 @@
       "ImageCollection": [
         "gossip-stone-bw_32x32.png",
         "sold-out_32x32.png",
-        "collected-skulltulas_32x32_v2.png"        
+        "collected-skulltulas-v2_32x32.png"        
       ]
     },
     {
@@ -1053,7 +1054,7 @@
         "sold-out_32x32.png",
         "key_32x32.png",
         "bk_32x32.png",
-        "collected-skulltulas_32x32_v2.png"        
+        "collected-skulltulas-v2_32x32.png"        
       ]
     },
     {
@@ -1067,7 +1068,7 @@
         "sold-out_32x32.png",
         "key_32x32.png",
         "bk_32x32.png",
-        "collected-skulltulas_32x32_v2.png"        
+        "collected-skulltulas-v2_32x32.png"        
       ]
     },
     {
@@ -1081,7 +1082,7 @@
         "sold-out_32x32.png",
         "key_32x32.png",
         "bk_32x32.png",
-        "collected-skulltulas_32x32_v2.png"        
+        "collected-skulltulas-v2_32x32.png"        
       ]
     },
     {
@@ -1095,7 +1096,7 @@
         "sold-out_32x32.png",
         "key_32x32.png",
         "bk_32x32.png",
-        "collected-skulltulas_32x32_v2.png"        
+        "collected-skulltulas-v2_32x32.png"        
       ]
     },
     {
@@ -1109,7 +1110,7 @@
         "sold-out_32x32.png",
         "key_32x32.png",
         "bk_32x32.png",
-        "collected-skulltulas_32x32_v2.png"        
+        "collected-skulltulas-v2_32x32.png"        
       ]
     },
     {
@@ -1123,7 +1124,7 @@
         "sold-out_32x32.png",
         "key_32x32.png",
         "bk_32x32.png",
-        "collected-skulltulas_32x32_v2.png"        
+        "collected-skulltulas-v2_32x32.png"        
       ]
     },
     {
@@ -1137,7 +1138,7 @@
         "sold-out_32x32.png",
         "key_32x32.png",
         "bk_32x32.png",
-        "collected-skulltulas_32x32_v2.png"        
+        "collected-skulltulas-v2_32x32.png"        
       ]
     },
     {
@@ -1151,7 +1152,7 @@
         "sold-out_32x32.png",
         "key_32x32.png",
         "bk_32x32.png",
-        "collected-skulltulas_32x32_v2.png"      ]
+        "collected-skulltulas-v2_32x32.png"      ]
     },
     {
       "Name": "SometimesHint6_GossipStone",
@@ -1161,12 +1162,12 @@
       "Visible": "false",
       "ImageCollection": [
         "gossip-stone_32x32.png",
-        "green-medallion_32x32.png",
-        "red-medallion_32x32.png",
-        "blue-medallion_32x32.png",
-        "purple-medallion_32x32.png",
-        "orange-medallion_32x32.png",
-        "yellow-medallion_32x32.png"
+        "Medallions/green-medallion_32x32.png",
+        "Medallions/red-medallion_32x32.png",
+        "Medallions/blue-medallion_32x32.png",
+        "Medallions/purple-medallion_32x32.png",
+        "Medallions/orange-medallion_32x32.png",
+        "Medallions/yellow-medallion_32x32.png"
       ]
     }
   ],

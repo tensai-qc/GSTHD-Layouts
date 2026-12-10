@@ -1,5 +1,6 @@
 {
 	"AppSize": {
+		"DefaultPathGoalCount": 1,
 		"Width": "538",
 		"Height": "250",
 		"BackgroundColor": "#1e1e1e",
@@ -53,7 +54,7 @@
 			"X": "12",
 			"Y": "12",
 			"ImageCollection": [
-				"dungeons/deku.png"
+				"Dungeons/deku.png"
 			]
 		},
 		{
@@ -61,7 +62,7 @@
 			"X": "12",
 			"Y": "42",
 			"ImageCollection": [
-				"dungeons/dc.png"
+				"Dungeons/dc.png"
 			]
 		},
 		{
@@ -69,7 +70,7 @@
 			"X": "12",
 			"Y": "72",
 			"ImageCollection": [
-				"dungeons/jabu.png"
+				"Dungeons/jabu.png"
 			]
 		},
 		{
@@ -77,7 +78,7 @@
 			"X": "12",
 			"Y": "102",
 			"ImageCollection": [
-				"dungeons/forest.png"
+				"Dungeons/forest.png"
 			]
 		},
 		{
@@ -85,7 +86,7 @@
 			"X": "12",
 			"Y": "132",
 			"ImageCollection": [
-				"dungeons/fire.png"
+				"Dungeons/fire.png"
 			]
 		},
 		{
@@ -93,7 +94,7 @@
 			"X": "260",
 			"Y": "12",
 			"ImageCollection": [
-				"dungeons/water.png"
+				"Dungeons/water.png"
 			]
 		},
 		{
@@ -101,7 +102,7 @@
 			"X": "260",
 			"Y": "42",
 			"ImageCollection": [
-				"dungeons/shadow.png"
+				"Dungeons/shadow.png"
 			]
 		},
 		{
@@ -109,7 +110,7 @@
 			"X": "260",
 			"Y": "72",
 			"ImageCollection": [
-				"dungeons/spirit.png"
+				"Dungeons/spirit.png"
 			]
 		},
 		{
@@ -117,7 +118,7 @@
 			"X": "260",
 			"Y": "102",
 			"ImageCollection": [
-				"dungeons/botw.png"
+				"Dungeons/botw.png"
 			]
 		},
 		{
@@ -125,7 +126,7 @@
 			"X": "260",
 			"Y": "132",
 			"ImageCollection": [
-				"dungeons/ice.png"
+				"Dungeons/ice.png"
 			]
 		},
 		{
@@ -133,7 +134,7 @@
 			"X": "260",
 			"Y": "162",
 			"ImageCollection": [
-				"dungeons/gtg.png"
+				"Dungeons/gtg.png"
 			]
 		}
 	],

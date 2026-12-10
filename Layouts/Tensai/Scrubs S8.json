@@ -1,6 +1,7 @@
 {
 	"Sometimes": "Hints/tensai_scrubs",
 	"AppSize": {
+		"DefaultPathGoalCount": 1,
 		"Width": "538",
 		"Height": "740",
 		"BackgroundColor": "#1e1e1e",
@@ -45,8 +46,8 @@
 			"Size": "32,32",
 			"Visible": "true",
 			"TinyImageCollection": [
-				"no-song_16x16.png",
-				"check-song_16x16.png"
+				"Songs/no-song_16x16.png",
+				"Songs/check-song_16x16.png"
 			]
 		},
 		"DefaultMedallions": {
@@ -491,7 +492,7 @@
 			"Y": "220",
 			"Size": "36, 36",
 			"ImageCollection": [
-				"collected-skulltulas_32x32_v2.png"
+				"collected-skulltulas-v2_32x32.png"
 			],
 			"CountPosition": "-4, 12",
 			"CountAlignment": "Right",
@@ -505,11 +506,11 @@
 			"X": "476",
 			"Y": "10",
 			"ImageCollection": [
-				"zeldas-lullaby-bw_32x32.png",
-				"zeldas-lullaby_32x32.png"
+				"Songs/zeldas-lullaby-bw_32x32.png",
+				"Songs/zeldas-lullaby_32x32.png"
 			],
 			"TinyImageCollection": [
-				"prelude_16x16.png"
+				"Songs/prelude_16x16.png"
 			]
 		},
 		{
@@ -517,8 +518,8 @@
 			"X": "476",
 			"Y": "66",
 			"ImageCollection": [
-				"epona-bw_32x32.png",
-				"epona_32x32.png"
+				"Songs/epona-bw_32x32.png",
+				"Songs/epona_32x32.png"
 			]
 		},
 		{
@@ -526,8 +527,8 @@
 			"X": "476",
 			"Y": "122",
 			"ImageCollection": [
-				"saria-bw_32x32.png",
-				"saria_32x32.png"
+				"Songs/saria-bw_32x32.png",
+				"Songs/saria_32x32.png"
 			]
 		},
 		{
@@ -535,8 +536,8 @@
 			"X": "476",
 			"Y": "178",
 			"ImageCollection": [
-				"suns-song-bw_32x32.png",
-				"suns-song_32x32.png"
+				"Songs/suns-song-bw_32x32.png",
+				"Songs/suns-song_32x32.png"
 			]
 		},
 		{
@@ -544,8 +545,8 @@
 			"X": "476",
 			"Y": "234",
 			"ImageCollection": [
-				"song-of-time-bw_32x32.png",
-				"song-of-time_32x32.png"
+				"Songs/song-of-time-bw_32x32.png",
+				"Songs/song-of-time_32x32.png"
 			]
 		},
 		{
@@ -553,8 +554,8 @@
 			"X": "476",
 			"Y": "290",
 			"ImageCollection": [
-				"song-of-storms-bw_32x32.png",
-				"song-of-storms_32x32.png"
+				"Songs/song-of-storms-bw_32x32.png",
+				"Songs/song-of-storms_32x32.png"
 			]
 		},
 		{
@@ -562,8 +563,8 @@
 			"X": "476",
 			"Y": "346",
 			"ImageCollection": [
-				"minuet-bw_32x32.png",
-				"minuet_32x32.png"
+				"Songs/minuet-bw_32x32.png",
+				"Songs/minuet_32x32.png"
 			]
 		},
 		{
@@ -571,8 +572,8 @@
 			"X": "476",
 			"Y": "402",
 			"ImageCollection": [
-				"bolero-bw_32x32.png",
-				"bolero_32x32.png"
+				"Songs/bolero-bw_32x32.png",
+				"Songs/bolero_32x32.png"
 			]
 		},
 		{
@@ -580,8 +581,8 @@
 			"X": "476",
 			"Y": "458",
 			"ImageCollection": [
-				"serenade-bw_32x32.png",
-				"serenade_32x32.png"
+				"Songs/serenade-bw_32x32.png",
+				"Songs/serenade_32x32.png"
 			]
 		},
 		{
@@ -589,8 +590,8 @@
 			"X": "476",
 			"Y": "514",
 			"ImageCollection": [
-				"nocturne-bw_32x32.png",
-				"nocturne_32x32.png"
+				"Songs/nocturne-bw_32x32.png",
+				"Songs/nocturne_32x32.png"
 			]
 		},
 		{
@@ -598,8 +599,8 @@
 			"X": "476",
 			"Y": "570",
 			"ImageCollection": [
-				"requiem-bw_32x32.png",
-				"requiem_32x32.png"
+				"Songs/requiem-bw_32x32.png",
+				"Songs/requiem_32x32.png"
 			]
 		},
 		{
@@ -607,8 +608,8 @@
 			"X": "476",
 			"Y": "626",
 			"ImageCollection": [
-				"prelude_32x32.png",
-				"prelude_32x32.png"
+				"Songs/prelude_32x32.png",
+				"Songs/prelude_32x32.png"
 			]
 		}
 	],
@@ -618,8 +619,8 @@
 			"X": "272",
 			"Y": "16",
 			"ImageCollection": [
-				"green-medallion-bw_32x32.png",
-				"green-medallion_32x32.png"
+				"Medallions/green-medallion-bw_32x32.png",
+				"Medallions/green-medallion_32x32.png"
 			],
 			"Label": {
 				"FontSize": "10.5pt"
@@ -630,8 +631,8 @@
 			"X": "336",
 			"Y": "16",
 			"ImageCollection": [
-				"red-medallion-bw_32x32.png",
-				"red-medallion_32x32.png"
+				"Medallions/red-medallion-bw_32x32.png",
+				"Medallions/red-medallion_32x32.png"
 			],
 			"Label": {
 				"FontSize": "10.5pt"
@@ -642,8 +643,8 @@
 			"X": "402",
 			"Y": "16",
 			"ImageCollection": [
-				"blue-medallion-bw_32x32.png",
-				"blue-medallion_32x32.png"
+				"Medallions/blue-medallion-bw_32x32.png",
+				"Medallions/blue-medallion_32x32.png"
 			],
 			"Label": {
 				"FontSize": "10.5pt"
@@ -654,8 +655,8 @@
 			"X": "272",
 			"Y": "72",
 			"ImageCollection": [
-				"purple-medallion-bw_32x32.png",
-				"purple-medallion_32x32.png"
+				"Medallions/purple-medallion-bw_32x32.png",
+				"Medallions/purple-medallion_32x32.png"
 			],
 			"Label": {
 				"FontSize": "10.5pt"
@@ -666,8 +667,8 @@
 			"X": "336",
 			"Y": "72",
 			"ImageCollection": [
-				"orange-medallion-bw_32x32.png",
-				"orange-medallion_32x32.png"
+				"Medallions/orange-medallion-bw_32x32.png",
+				"Medallions/orange-medallion_32x32.png"
 			],
 			"Label": {
 				"FontSize": "10.5pt"
@@ -678,8 +679,8 @@
 			"X": "402",
 			"Y": "72",
 			"ImageCollection": [
-				"yellow-medallion-bw_32x32.png",
-				"yellow-medallion_32x32.png"
+				"Medallions/yellow-medallion-bw_32x32.png",
+				"Medallions/yellow-medallion_32x32.png"
 			],
 			"Label": {
 				"FontSize": "10.5pt"
@@ -691,8 +692,8 @@
 			"Y": "128",
 			"Size": "32, 32",
 			"ImageCollection": [
-				"kokiri-stone-bw_32x32.png",
-				"kokiri-stone_32x32.png"
+				"Medallions/kokiri-stone-bw_32x32.png",
+				"Medallions/kokiri-stone_32x32.png"
 			],
 			"Label": {
 				"FontSize": "10pt"
@@ -704,8 +705,8 @@
 			"Y": "128",
 			"Size": "32, 32",
 			"ImageCollection": [
-				"goron-stone-bw_32x32.png",
-				"goron-stone_32x32.png"
+				"Medallions/goron-stone-bw_32x32.png",
+				"Medallions/goron-stone_32x32.png"
 			],
 			"Label": {
 				"FontSize": "10pt"
@@ -717,8 +718,8 @@
 			"Y": "128",
 			"Size": "32, 32",
 			"ImageCollection": [
-				"zora-stone-bw_32x32.png",
-				"zora-stone_32x32.png"
+				"Medallions/zora-stone-bw_32x32.png",
+				"Medallions/zora-stone_32x32.png"
 			],
 			"Label": {
 				"FontSize": "10pt"
@@ -731,7 +732,7 @@
 			"X": "282",
 			"Y": "262",
 			"ImageCollection": [
-				"20-gold-skulltula_32x32_v2.png"
+				"Hints/20-gold-skulltula-v2_32x32.png"
 			]
 		},
 		{
@@ -739,7 +740,7 @@
 			"X": "282",
 			"Y": "300",
 			"ImageCollection": [
-				"30-gold-skulltula_32x32_v2.png"
+				"Hints/30-gold-skulltula-v2_32x32.png"
 			]
 		},
 		{
@@ -747,7 +748,7 @@
 			"X": "262",
 			"Y": "340",
 			"ImageCollection": [
-				"irons-serenade_32x32.png"
+				"Hints/irons-serenade_32x32.png"
 			]
 		},
 		{
@@ -771,7 +772,7 @@
 			"X": "374",
 			"Y": "340",
 			"ImageCollection": [
-				"frogs-1-2_32x32.png"
+				"Hints/frogs-1-2_32x32.png"
 			]
 		},
 		{
@@ -779,7 +780,7 @@
 			"X": "315",
 			"Y": "378",
 			"ImageCollection": [
-				"dins-strength-3_32x32.png"
+				"Hints/dins-strength-3_32x32.png"
 			]
 		}
 	],
@@ -1041,16 +1042,16 @@
 				"sold-out_32x32.png"
 			],
 			"PathGoalImageCollection": [
-				"bosses/unknown_32x32.png",
-				"kokiri-stone_32x32.png",
-				"goron-stone_32x32.png",
-				"zora-stone_32x32.png",
-				"green-medallion_32x32.png",
-				"red-medallion_32x32.png",
-				"blue-medallion_32x32.png",
-				"purple-medallion_32x32.png",
-				"orange-medallion_32x32.png",
-				"yellow-medallion_32x32.png"
+				"Bosses/unknown_32x32.png",
+				"Medallions/kokiri-stone_32x32.png",
+				"Medallions/goron-stone_32x32.png",
+				"Medallions/zora-stone_32x32.png",
+				"Medallions/green-medallion_32x32.png",
+				"Medallions/red-medallion_32x32.png",
+				"Medallions/blue-medallion_32x32.png",
+				"Medallions/purple-medallion_32x32.png",
+				"Medallions/orange-medallion_32x32.png",
+				"Medallions/yellow-medallion_32x32.png"
 			]
 		}
 	]
