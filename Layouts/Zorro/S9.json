@@ -1,0 +1,1960 @@
+{	
+	"AppSize" : {
+		"Width": "455",
+		"Height": "870",
+		"BackgroundColor": "10, 20, 22"
+	},
+	"Items" : [
+		{
+			"Name" : "Slingshot",
+			"X" : "140",
+			"Y" : "5",
+			"Visible" : "true",
+			"Size" : "30, 30",
+			"ImageCollection" : [
+				"slingshot-dark_32x32.png",
+				"slingshot-30_32x32.png",
+				"slingshot-40_32x32.png",
+				"slingshot-50_32x32.png"
+			]
+		},
+		{
+			"Name" : "Boomerang",
+			"X" : "140",
+			"Y" : "40",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"boomerang-dark_32x32.png",
+				"boomerang_32x32.png"
+			]
+		},
+		{
+			"Name" : "Bombs",
+			"X" : "180",
+			"Y" : "5",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"bombs-dark_32x32.png",
+				"bombs-20_32x32.png",
+				"bombs-30_32x32.png",
+				"bombs-40_32x32.png"
+			]
+		},
+		{
+			"Name" : "Bombchus",
+			"X" : "180",
+			"Y" : "40",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"bomb-chu-dark_32x32.png",
+				"bomb-chu_32x32.png"
+			]
+		},
+		{
+			"Name" : "Lens",
+			"X" : "180",
+			"Y" : "75",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"lens-dark_32x32.png",
+				"lens_32x32.png"
+			]
+		},
+		{
+			"Name" : "Hammer",
+			"X" : "220",
+			"Y" : "75",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"hammer-dark_32x32.png",
+				"hammer_32x32.png"
+			]
+		},		
+		{
+			"Name" : "Hookshot",
+			"X" : "220",
+			"Y" : "40",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"hookshot-dark_32x32.png",
+				"hookshot_32x32.png",
+				"longshot_32x32.png"
+			]
+		},
+		{
+			"Name": "Bow",
+			"X" : "220",
+			"Y" : "5",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"bow-dark_32x32.png",
+				"bow-30_32x32.png",
+				"bow-40_32x32.png",
+				"bow-50_32x32.png"
+			]
+		},
+		{
+			"Name" : "Bottle1",
+			"X" : "185",
+			"Y" : "110",
+			"Size" : "30, 30",
+			"Visible" : "false",
+			"ImageCollection" : [
+				"bottle-empty-bw_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-milk_32x32.png",
+				"bottle-green_32x32.png",
+				"bottle-red_32x32.png",
+				"bottle-blue_32x32.png",
+				"bottle-fairy_32x32.png",
+				"bottle-bugs_32x32.png",
+				"bottle-poe_32x32.png",
+				"bottle-big-poe_32x32.png",
+				"bottle-blue-fire_32x32.png",
+				"bottle-fish_32x32.png"
+			]
+		},
+		{
+			"Name" : "Bottle2",
+			"X" : "62",
+			"Y" : "195",
+			"Size" : "32, 32",
+			"Visible" : "false",
+			"ImageCollection" : [
+				"bottle-empty-bw_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-milk_32x32.png",
+				"bottle-green_32x32.png",
+				"bottle-red_32x32.png",
+				"bottle-blue_32x32.png",
+				"bottle-fairy_32x32.png",
+				"bottle-bugs_32x32.png",
+				"bottle-poe_32x32.png",
+				"bottle-big-poe_32x32.png",
+				"bottle-blue-fire_32x32.png",
+				"bottle-fish_32x32.png"
+			]
+		},
+		{
+			"Name" : "Bottle3",
+			"X" : "230",
+			"Y" : "118",
+			"Size" : "30, 30",
+			"Visible" : "false",
+			"ImageCollection" : [
+				"bottle-empty-bw_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-milk_32x32.png",
+				"bottle-green_32x32.png",
+				"bottle-red_32x32.png",
+				"bottle-blue_32x32.png",
+				"bottle-fairy_32x32.png",
+				"bottle-bugs_32x32.png",
+				"bottle-poe_32x32.png",
+				"bottle-big-poe_32x32.png",
+				"bottle-blue-fire_32x32.png",
+				"bottle-fish_32x32.png"
+			]
+		},
+		{
+			"Name" : "Bottle4",
+			"X" : "140",
+			"Y" : "75",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"bottle-rutos-letter-dark_32x32.png",
+				"bottle-rutos-letter-empty_32x32.png",
+				"bottle-rutos-letter_32x32.png"
+			]
+		},	
+		{
+			"Name" : "MaskItems",
+			"X" : "310",
+			"Y" : "75",
+			"Size" : "30, 30",
+			"Visible" : "false",
+			"ImageCollection" : [
+				"zeldas-letter_32x32.png",
+				"keaton-mask_32x32.png",
+				"skull-mask_32x32.png",
+			]
+		},
+		{
+			"Name" : "ocarina",
+			"X" : "308",
+			"Y" : "75",
+			"Size" : "30, 30",
+			"Visible" : "false",
+			"ImageCollection" : [
+				"ocarina-bw_32x32.png",
+				"ocarina_32x32.png",
+				"ocarina-of-time_32x32.png",
+			]
+		},
+		{
+			"Name" : "BiggoronItems",
+			"X" : "300",
+			"Y" : "75",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"prescription-dark_32x32.png",
+				"prescription_32x32.png",
+				"kz-frog_32x32.png",
+				"eye-drops_32x32.png",
+				"claim-check_32x32.png"
+			]
+		},
+		{
+			"Name" : "FireArrow",
+			"X" : "260",
+			"Y" : "5",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"fire-arrows-dark_32x32.png",
+				"fire-arrows_32x32.png"
+			]
+		},	
+			{
+			"Name" : "IceArrow",
+			"X" : "260",
+			"Y" : "40",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"ice-arrows-dark_32x32.png",
+				"ice-arrows_32x32.png"
+			]
+		},
+		{
+			"Name" : "LightArrow",
+			"X" : "260",
+			"Y" : "75",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"light-arrows-dark_32x32.png",
+				"light-arrows_32x32.png"
+			]
+		},
+		{
+			"Name" : "Dins",
+			"X" : "300",
+			"Y" : "5",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"DragAndDropImageName" : "dins-fire_32x32.png",
+			"ImageCollection" : [
+				"dins-fire-dark_32x32.png",
+				"dins-fire_32x32.png"
+			]
+		},	
+		{
+			"Name" : "Farores",
+			"X" : "300",
+			"Y" : "40",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"farores-wind-dark_32x32.png",
+				"farores-wind_32x32.png"
+			]
+		},
+			{
+			"Name" : "Scale",
+			"X" : "5",
+			"Y" : "40",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"scale-dark_32x32.png",
+				"scale_32x32.png",
+				"golden-scale_32x32.png"
+			]
+		},
+		{
+			"Name" : "Strength",
+			"X" : "5",
+			"Y" : "5",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"strength-dark_32x32.png",
+				"strength_32x32.png",
+				"strength2_32x32.png",
+				"strength3_32x32.png",
+			]
+		},
+		{
+			"Name" : "Wallet",
+			"X" : "5",
+			"Y" : "75",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"wallet-dark_32x32.png",
+				"wallet-200_32x32.png",
+				"wallet-500_32x32.png"
+			]
+		},		
+		{
+			"Name" : "Magic",
+			"X" : "5",
+			"Y" : "110",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"magic-dark_32x32.png",
+				"magic_32x32.png",
+				"double-magic_32x32.png"
+			]
+		},
+		{
+			"Name" : "KokiriSword",
+			"X" : "40",
+			"Y" : "3",
+			"Size" : "37, 37",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"kokiri-sword-dark_32x32.png",
+				"kokiri-sword_32x32.png",
+			]
+		},
+		{
+			"Name" : "BiggoronSword",
+			"X" : "79",
+			"Y" : "5",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"biggoron-sword-dark_32x32.png",
+				"biggoron-sword_32x32.png",
+			]
+		},
+		{
+			"Name" : "HylianShield",
+			"X" : "40",
+			"Y" : "40",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"hylian-shield-dark_32x32.png",
+				"hylian-shield_32x32.png"
+			]
+		},
+		{
+			"Name" : "MirrorShield",
+			"X" : "79",
+			"Y" : "40",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"mirror-shield-dark_32x32.png",
+				"mirror-shield_32x32.png"
+			]
+		},
+		{
+			"Name" : "GoronTunic",
+			"X" : "40",
+			"Y" : "75",
+			"Size" : "32, 32",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"goron-tunic-dark_32x32.png",
+				"goron-tunic_32x32.png"
+			]
+		},	
+		{
+			"Name" : "ZoraTunic",
+			"X" : "79",
+			"Y" : "75",
+			"Size" : "32, 32",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"zora-tunic-dark_32x32.png",
+				"zora-tunic_32x32.png"
+			]
+		},
+		{
+			"Name" : "Iron",
+			"X" : "40",
+			"Y" : "110",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"iron-boots-dark_32x32.png",
+				"iron-boots_32x32.png"
+			]
+		},	
+		{
+			"Name" : "Hover",
+			"X" : "79",
+			"Y" : "110",
+			"Size" : "30, 30",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"hover-boots-dark_32x32.png",
+				"hover-boots_32x32.png"
+			]
+		},
+		{
+			"Name" : "Boss1",
+			"X" : "3",
+			"Y" : "265",
+			"Size" : "26, 20",
+			"Visible" : "true",
+			"ImageCollection" : [
+           			 "Bosses/unknown_32x24.png",
+				 "Bosses/gohma_32x24.png",
+           			 "Bosses/dodongo_32x24.png",
+           			 "Bosses/barinade_32x24.png",
+           			 "Bosses/pg2_32x24.png",
+           			 "Bosses/volvagia_32x24.png",
+           			 "Bosses/morpha_32x24.png",
+           			 "Bosses/twinrova_32x24.png",
+           			 "Bosses/bongo_32x24.png"
+			]
+		},
+ 		{
+			"Name" : "Boss2",
+			"X" : "3",
+			"Y" : "285",
+			"Size" : "26, 20",
+			"Visible" : "true",
+			"ImageCollection" : [
+            			 "Bosses/unknown_32x24.png",
+				 "Bosses/gohma_32x24.png",
+            			 "Bosses/dodongo_32x24.png",
+           			 "Bosses/barinade_32x24.png",
+           			 "Bosses/pg2_32x24.png",
+           			 "Bosses/volvagia_32x24.png",
+           			 "Bosses/morpha_32x24.png",
+            			 "Bosses/twinrova_32x24.png",
+           			 "Bosses/bongo_32x24.png"
+			]
+		},
+ 		{
+			"Name" : "Boss3",
+			"X" : "3",
+			"Y" : "305",
+			"Size" : "26, 20",
+			"Visible" : "true",
+			"ImageCollection" : [
+            "Bosses/unknown_32x24.png",
+				"Bosses/gohma_32x24.png",
+            "Bosses/dodongo_32x24.png",
+            "Bosses/barinade_32x24.png",
+            "Bosses/pg2_32x24.png",
+            "Bosses/volvagia_32x24.png",
+            "Bosses/morpha_32x24.png",
+            "Bosses/twinrova_32x24.png",
+            "Bosses/bongo_32x24.png"
+			]
+		},
+ 		{
+			"Name" : "Boss4",
+			"X" : "3",
+			"Y" : "325",
+			"Size" : "26, 20",
+			"Visible" : "true",
+			"ImageCollection" : [
+            "Bosses/unknown_32x24.png",
+				"Bosses/gohma_32x24.png",
+            "Bosses/dodongo_32x24.png",
+            "Bosses/barinade_32x24.png",
+            "Bosses/pg2_32x24.png",
+            "Bosses/volvagia_32x24.png",
+            "Bosses/morpha_32x24.png",
+            "Bosses/twinrova_32x24.png",
+            "Bosses/bongo_32x24.png"
+			]
+		},
+ 		{
+			"Name" : "Boss5",
+			"X" : "3",
+			"Y" : "345",
+			"Size" : "26, 20",
+			"Visible" : "true",
+			"ImageCollection" : [
+            "Bosses/unknown_32x24.png",
+				"Bosses/gohma_32x24.png",
+            "Bosses/dodongo_32x24.png",
+            "Bosses/barinade_32x24.png",
+            "Bosses/pg2_32x24.png",
+            "Bosses/volvagia_32x24.png",
+            "Bosses/morpha_32x24.png",
+            "Bosses/twinrova_32x24.png",
+            "Bosses/bongo_32x24.png"
+			]
+		},
+		{
+			"Name" : "dj1",
+			"X" : "340",
+			"Y" : "5",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+            "Dungeons/deku-v2.png"
+			]
+		},
+		{
+			"Name" : "dj2",
+			"X" : "340",
+			"Y" : "26",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+            "Dungeons/dc-v2.png"
+			]
+		},
+		{
+			"Name" : "dj3",
+			"X" : "340",
+			"Y" : "47",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+            "Dungeons/jabu-v2.png"
+			]
+		},
+		{
+			"Name" : "dj4",
+			"X" : "340",
+			"Y" : "68",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+            "Dungeons/forest-v2.png"
+			]
+		},
+		{
+			"Name" : "dj5",
+			"X" : "340",
+			"Y" : "89",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+            "Dungeons/fire-v2.png"
+			]
+		},
+		{
+			"Name" : "dj6",
+			"X" : "340",
+			"Y" : "110",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+            "Dungeons/water-v2.png"
+			]
+		},
+		{
+			"Name" : "dj7",
+			"X" : "340",
+			"Y" : "131",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+            "Dungeons/shadow-v2.png"
+			]
+		},
+		{
+			"Name" : "dj8",
+			"X" : "340",
+			"Y" : "152",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+            "Dungeons/spirit-v2.png"
+			]
+		},
+		{
+			"Name" : "dj9",
+			"X" : "340",
+			"Y" : "173",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+            "Dungeons/botw-v2.png"
+			]
+		},
+		{
+			"Name" : "dj10",
+			"X" : "340",
+			"Y" : "194",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+            "Dungeons/ice-v2.png"
+			]
+		},
+		{
+			"Name" : "dj11",
+			"X" : "340",
+			"Y" : "215",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+            "Dungeons/gtg-v2.png"
+			]
+		},
+		{
+			"Name" : "2dj1",
+			"X" : "390",
+			"Y" : "5",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+			"Dungeons/unknown-v2.png",
+            "Dungeons/deku-v2.png",
+			"Dungeons/dc-v2.png",
+			"Dungeons/jabu-v2.png",
+			"Dungeons/forest-v2.png",
+			"Dungeons/fire-v2.png",
+			"Dungeons/water-v2.png",
+			"Dungeons/shadow-v2.png",
+			"Dungeons/spirit-v2.png",
+			"Dungeons/botw-v2.png",
+			"Dungeons/ice-v2.png",
+			"Dungeons/gtg-v2.png"
+			]
+		},
+		{
+			"Name" : "2dj2",
+			"X" : "390",
+			"Y" : "26",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+			"Dungeons/unknown-v2.png",
+            "Dungeons/deku-v2.png",
+			"Dungeons/dc-v2.png",
+			"Dungeons/jabu-v2.png",
+			"Dungeons/forest-v2.png",
+			"Dungeons/fire-v2.png",
+			"Dungeons/water-v2.png",
+			"Dungeons/shadow-v2.png",
+			"Dungeons/spirit-v2.png",
+			"Dungeons/botw-v2.png",
+			"Dungeons/ice-v2.png",
+			"Dungeons/gtg-v2.png"
+			]
+		},
+		{
+			"Name" : "2dj3",
+			"X" : "390",
+			"Y" : "47",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+			"Dungeons/unknown-v2.png",
+            "Dungeons/deku-v2.png",
+			"Dungeons/dc-v2.png",
+			"Dungeons/jabu-v2.png",
+			"Dungeons/forest-v2.png",
+			"Dungeons/fire-v2.png",
+			"Dungeons/water-v2.png",
+			"Dungeons/shadow-v2.png",
+			"Dungeons/spirit-v2.png",
+			"Dungeons/botw-v2.png",
+			"Dungeons/ice-v2.png",
+			"Dungeons/gtg-v2.png"
+			]
+		},
+		{
+			"Name" : "2dj4",
+			"X" : "390",
+			"Y" : "68",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+			"Dungeons/unknown-v2.png",
+            "Dungeons/deku-v2.png",
+			"Dungeons/dc-v2.png",
+			"Dungeons/jabu-v2.png",
+			"Dungeons/forest-v2.png",
+			"Dungeons/fire-v2.png",
+			"Dungeons/water-v2.png",
+			"Dungeons/shadow-v2.png",
+			"Dungeons/spirit-v2.png",
+			"Dungeons/botw-v2.png",
+			"Dungeons/ice-v2.png",
+			"Dungeons/gtg-v2.png"
+			]
+		},
+		{
+			"Name" : "2dj5",
+			"X" : "390",
+			"Y" : "89",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+			"Dungeons/unknown-v2.png",
+            "Dungeons/deku-v2.png",
+			"Dungeons/dc-v2.png",
+			"Dungeons/jabu-v2.png",
+			"Dungeons/forest-v2.png",
+			"Dungeons/fire-v2.png",
+			"Dungeons/water-v2.png",
+			"Dungeons/shadow-v2.png",
+			"Dungeons/spirit-v2.png",
+			"Dungeons/botw-v2.png",
+			"Dungeons/ice-v2.png",
+			"Dungeons/gtg-v2.png"
+			]
+		},
+		{
+			"Name" : "2dj6",
+			"X" : "390",
+			"Y" : "110",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+			"Dungeons/unknown-v2.png",
+            "Dungeons/deku-v2.png",
+			"Dungeons/dc-v2.png",
+			"Dungeons/jabu-v2.png",
+			"Dungeons/forest-v2.png",
+			"Dungeons/fire-v2.png",
+			"Dungeons/water-v2.png",
+			"Dungeons/shadow-v2.png",
+			"Dungeons/spirit-v2.png",
+			"Dungeons/botw-v2.png",
+			"Dungeons/ice-v2.png",
+			"Dungeons/gtg-v2.png"
+			]
+		},
+		{
+			"Name" : "2dj7",
+			"X" : "390",
+			"Y" : "131",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+			"Dungeons/unknown-v2.png",
+            "Dungeons/deku-v2.png",
+			"Dungeons/dc-v2.png",
+			"Dungeons/jabu-v2.png",
+			"Dungeons/forest-v2.png",
+			"Dungeons/fire-v2.png",
+			"Dungeons/water-v2.png",
+			"Dungeons/shadow-v2.png",
+			"Dungeons/spirit-v2.png",
+			"Dungeons/botw-v2.png",
+			"Dungeons/ice-v2.png",
+			"Dungeons/gtg-v2.png"
+			]
+		},
+		{
+			"Name" : "2dj8",
+			"X" : "390",
+			"Y" : "152",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+			"Dungeons/unknown-v2.png",
+            "Dungeons/deku-v2.png",
+			"Dungeons/dc-v2.png",
+			"Dungeons/jabu-v2.png",
+			"Dungeons/forest-v2.png",
+			"Dungeons/fire-v2.png",
+			"Dungeons/water-v2.png",
+			"Dungeons/shadow-v2.png",
+			"Dungeons/spirit-v2.png",
+			"Dungeons/botw-v2.png",
+			"Dungeons/ice-v2.png",
+			"Dungeons/gtg-v2.png"
+			]
+		},
+		{
+			"Name" : "2dj9",
+			"X" : "390",
+			"Y" : "173",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+			"Dungeons/unknown-v2.png",
+            "Dungeons/deku-v2.png",
+			"Dungeons/dc-v2.png",
+			"Dungeons/jabu-v2.png",
+			"Dungeons/forest-v2.png",
+			"Dungeons/fire-v2.png",
+			"Dungeons/water-v2.png",
+			"Dungeons/shadow-v2.png",
+			"Dungeons/spirit-v2.png",
+			"Dungeons/botw-v2.png",
+			"Dungeons/ice-v2.png",
+			"Dungeons/gtg-v2.png"
+			]
+		},
+		{
+			"Name" : "2dj10",
+			"X" : "390",
+			"Y" : "194",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+			"Dungeons/unknown-v2.png",
+            "Dungeons/deku-v2.png",
+			"Dungeons/dc-v2.png",
+			"Dungeons/jabu-v2.png",
+			"Dungeons/forest-v2.png",
+			"Dungeons/fire-v2.png",
+			"Dungeons/water-v2.png",
+			"Dungeons/shadow-v2.png",
+			"Dungeons/spirit-v2.png",
+			"Dungeons/botw-v2.png",
+			"Dungeons/ice-v2.png",
+			"Dungeons/gtg-v2.png"
+			]
+		},
+		{
+			"Name" : "2dj11",
+			"X" : "390",
+			"Y" : "215",
+			"Size" : "48, 18",
+			"Visible" : "true",
+			"ImageCollection" : [
+			"Dungeons/unknown-v2.png",
+            "Dungeons/deku-v2.png",
+			"Dungeons/dc-v2.png",
+			"Dungeons/jabu-v2.png",
+			"Dungeons/forest-v2.png",
+			"Dungeons/fire-v2.png",
+			"Dungeons/water-v2.png",
+			"Dungeons/shadow-v2.png",
+			"Dungeons/spirit-v2.png",
+			"Dungeons/botw-v2.png",
+			"Dungeons/ice-v2.png",
+			"Dungeons/gtg-v2.png"
+			]
+		}
+	],	
+
+	"CollectedItems" : [
+		{
+			"Name" : "CollectedSkulls",
+			"X" : "275",
+			"Y" : "410",
+			"Size" : "30, 30",
+			"Visible" : "false",
+			"ImageCollection" : [
+				"collected-skulltulas_32x32.png"
+			],
+			
+			"LabelFontName" : "Consolas",
+			"LabelFontSize" : "14",
+			"LabelFontStyle" : "Bold",
+			"LabelColor" : "White"
+		}
+	],
+	"Songs" : [
+		{
+			"Name" : "ZeldasLullaby",
+			"X" : "10",
+			"Y" : "178",
+			"Size" : "28, 23",
+			"Visible" : "true",
+			"DragAndDropImageName" : "Songs/zeldas-lullaby_32x32.png",
+			"ImageCollection" : [
+				"Songs/zeldas-lullaby-dark_32x40.png",
+				"Songs/zeldas-lullaby_32x40.png",
+			],
+			"TinyImageCollection" : [
+				"Songs/no-song-dot_16x16.png",
+				"Songs/check-song_16x16.png"
+			]
+		},
+		{
+			"Name" : "EponasSong",
+			"X" : "42",
+			"Y" : "178",
+			"Size" : "28, 23",
+			"Visible" : "true",
+			"DragAndDropImageName" : "Songs/epona_32x32.png",
+			"ImageCollection" : [
+				"Songs/epona-dark_32x40.png",
+				"Songs/epona_32x40.png",
+			],
+			"TinyImageCollection" : [
+				"Songs/no-song-dot_16x16.png",
+				"Songs/check-song_16x16.png"
+			]
+		},
+		{
+			"Name" : "SariasSong",
+			"X" : "74",
+			"Y" : "178",
+			"Size" : "28, 23",
+			"Visible" : "true",
+			"DragAndDropImageName" : "Songs/saria_32x32.png",
+			"ImageCollection" : [
+				"Songs/saria-dark_32x40.png",
+				"Songs/saria_32x40.png",
+			],
+			"TinyImageCollection" : [
+				"Songs/no-song-dot_16x16.png",
+				"Songs/check-song_16x16.png"
+			]
+		},
+		{
+			"Name" : "SunsSong",
+			"X" : "107",
+			"Y" : "178",
+			"Size" : "28, 23",
+			"Visible" : "true",
+			"DragAndDropImageName" : "Songs/suns-song_32x32.png",
+			"ImageCollection" : [
+				"Songs/suns-song-dark_32x40.png",
+				"Songs/suns-song_32x40.png",
+			],
+			"TinyImageCollection" : [
+				"Songs/no-song-dot_16x16.png",
+				"Songs/check-song_16x16.png"
+			]
+		},
+		{
+			"Name" : "SongOfTime",
+			"X" : "138",
+			"Y" : "178",
+			"Size" : "28, 23",
+			"Visible" : "true",
+			"DragAndDropImageName" : "Songs/song-of-time_32x32.png",
+			"ImageCollection" : [
+				"Songs/song-of-time-dark_32x40.png",
+				"Songs/song-of-time_32x40.png",
+			],
+			"TinyImageCollection" : [
+				"Songs/no-song-dot_16x16.png",
+				"Songs/check-song_16x16.png"
+			]
+		},
+		{
+			"Name" : "SongOfStorms",
+			"X" : "170",
+			"Y" : "178",
+			"Size" : "28, 23",
+			"Visible" : "true",
+			"DragAndDropImageName" : "Songs/song-of-storms-v2_32x32.png",
+			"ImageCollection" : [
+				"Songs/song-of-storms-v2-dark_32x40.png",
+				"Songs/song-of-storms-v2_32x40.png",
+			],
+			"TinyImageCollection" : [
+				"Songs/no-song-dot_16x16.png",
+				"Songs/check-song_16x16.png"
+			]
+		},
+		{
+			"Name" : "Minuet",
+			"X" : "10",
+			"Y" : "219",
+			"Size" : "28, 23",
+			"Visible" : "true",
+			"DragAndDropImageName" : "Songs/minuet_32x32.png",
+			"ImageCollection" : [
+				"Songs/minuet-dark_27x34.png",
+				"Songs/minuet_32x40.png",
+			],
+			"TinyImageCollection" : [
+				"Songs/no-song-dot_16x16.png",
+				"Songs/check-song_16x16.png"
+			]
+		},
+		{
+			"Name" : "Bolero",
+			"X" : "42",
+			"Y" : "219",
+			"Size" : "28, 23",
+			"Visible" : "true",
+			"DragAndDropImageName" : "Songs/bolero_32x32.png",
+			"ImageCollection" : [
+				"Songs/bolero-dark_27x34.png",
+				"Songs/bolero_32x40.png",
+			],
+			"TinyImageCollection" : [
+				"Songs/no-song-dot_16x16.png",
+				"Songs/check-song_16x16.png"
+			]
+		},
+		
+		{
+			"Name" : "Serenade",
+			"X" : "74",
+			"Y" : "219",
+			"Size" : "28, 23",
+			"Visible" : "true",
+			"DragAndDropImageName" : "Songs/serenade_32x32.png",
+			"ImageCollection" : [
+				"Songs/serenade-dark_27x34.png",
+				"Songs/serenade_32x40.png",
+			],
+			"TinyImageCollection" : [
+				"Songs/no-song-dot_16x16.png",
+				"Songs/check-song_16x16.png"
+			]
+		},
+		{
+			"Name" : "Nocturne",
+			"X" : "138",
+			"Y" : "219",
+			"Size" : "28, 23",
+			"Visible" : "true",
+			"DragAndDropImageName" : "Songs/nocturne_32x32.png",
+			"ImageCollection" : [
+				"Songs/nocturne-dark_27x34.png",
+				"Songs/nocturne_32x40.png",
+			],
+			"TinyImageCollection" : [
+				"Songs/no-song-dot_16x16.png",
+				"Songs/check-song_16x16.png"
+			]
+		},
+		{
+			"Name" : "Requiem",
+			"X" : "107",
+			"Y" : "219",
+			"Size" : "28, 23",
+			"Visible" : "true",
+			"DragAndDropImageName" : "Songs/requiem_32x32.png",
+			"ImageCollection" : [
+				"Songs/requiem-dark_27x34.png",
+				"Songs/requiem_32x40.png",
+			],
+			"TinyImageCollection" : [
+				"Songs/no-song-dot_16x16.png",
+				"Songs/check-song_16x16.png"
+			]
+		},
+		{
+			"Name" : "Prelude",
+			"X" : "170",
+			"Y" : "219",
+			"Size" : "28, 23",
+			"Visible" : "true",
+			"DragAndDropImageName" : "Songs/prelude_32x32.png",
+			"ImageCollection" : [
+				"Songs/prelude-dark_27x34.png",
+				"Songs/prelude_32x40.png",
+			],
+			"TinyImageCollection" : [
+				"Songs/no-song-dot_16x16.png",
+				"Songs/check-song_16x16.png"
+			]
+		},
+	],
+	"Medallions" : [
+		{
+			"Name" : "GreenMedallion",
+			"X" : "220",
+			"Y" : "144",
+			"Size" : "32, 32",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"Medallions/green-medallion-v2-dim_32x32.png",
+				"Medallions/green-medallion-v2_32x32.png"
+			],
+			"Label": {    
+				"TextCollection": [
+					"????",
+					"FREE",
+					"DEKU",
+					"DC",
+					"JABU",
+					"FOREST",
+					"FIRE",
+					"WATER",
+					"SHADOW",
+					"SPIRIT"
+				],    
+				"FontName" : "outfit",
+				"FontSize": "8",
+				"FontStyle" : "Bold"
+			}
+		},
+		{
+			"Name": "RedMedallion",
+			"X" : "258",
+			"Y" : "144",
+			"Size" : "32, 32",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"Medallions/red-medallion-v2-dim_32x32.png",
+				"Medallions/red-medallion-v2_32x32.png"
+			],
+			"Label": {    
+				"TextCollection": [
+					"????",
+					"FREE",
+					"DEKU",
+					"DC",
+					"JABU",
+					"FOREST",
+					"FIRE",
+					"WATER",
+					"SHADOW",
+					"SPIRIT"
+				],    
+				"FontName" : "outfit",
+				"FontSize": "8",
+				"FontStyle" : "Bold"
+			}
+		},
+		{
+			"Name" : "BlueMedallion",
+			"X" : "296",
+			"Y" : "144",
+			"Size" : "32, 32",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"Medallions/blue-medallion-v2-dim_32x32.png",
+				"Medallions/blue-medallion-v2_32x32.png"
+			],
+			"Label": {    
+				"TextCollection": [
+					"????",
+					"FREE",
+					"DEKU",
+					"DC",
+					"JABU",
+					"FOREST",
+					"FIRE",
+					"WATER",
+					"SHADOW",
+					"SPIRIT"
+				],    
+				"FontName" : "outfit",
+				"FontSize": "8",
+				"FontStyle" : "Bold"
+			}
+		},
+		{
+			"Name" : "PurpleMedallion",
+			"X" : "220",
+			"Y" : "184",
+			"Size" : "32, 32",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"Medallions/purple-medallion-v2-dim_32x32.png",
+				"Medallions/purple-medallion-v2_32x32.png"
+			],
+			"Label": {    
+				"TextCollection": [
+					"????",
+					"FREE",
+					"DEKU",
+					"DC",
+					"JABU",
+					"FOREST",
+					"FIRE",
+					"WATER",
+					"SHADOW",
+					"SPIRIT"
+				],    
+				"FontName" : "outfit",
+				"FontSize": "8",
+				"FontStyle" : "Bold"
+			}
+		},
+		{
+			"Name" : "OrangeMedallion",
+			"X" : "258",
+			"Y" : "184",
+			"Size" : "32, 32",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"Medallions/orange-medallion-v2-dim_32x32.png",
+				"Medallions/orange-medallion-v2_32x32.png"
+			],
+			"Label": {    
+				"TextCollection": [
+					"????",
+					"FREE",
+					"DEKU",
+					"DC",
+					"JABU",
+					"FOREST",
+					"FIRE",
+					"WATER",
+					"SHADOW",
+					"SPIRIT"
+				],    
+				"FontName" : "outfit",
+				"FontSize": "8",
+				"FontStyle" : "Bold"
+			}
+		},
+		{
+			"Name" : "YellowMedallion",
+			"X" : "296",
+			"Y" : "184",
+			"Size" : "32, 32",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"Medallions/yellow-medallion-v2-dim_32x32.png",
+				"Medallions/yellow-medallion-v2_32x32.png"
+			],
+			"Label": {    
+				"TextCollection": [
+					"????",
+					"FREE",
+					"DEKU",
+					"DC",
+					"JABU",
+					"FOREST",
+					"FIRE",
+					"WATER",
+					"SHADOW",
+					"SPIRIT"
+				],    
+				"FontName" : "outfit",
+				"FontSize": "8",
+				"FontStyle" : "Bold"
+			}
+		},
+		{
+			"Name" : "KokiriStone",
+			"X" : "223",
+			"Y" : "224",
+			"Size" : "24, 24",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"Medallions/kokiri-stone-dark_32x32.png",
+				"Medallions/kokiri-stone_32x32.png"
+			],
+			"Label": {    
+				"TextCollection": [
+					"????",
+					"FREE",
+					"DEKU",
+					"DC",
+					"JABU",
+					"FOREST",
+					"FIRE",
+					"WATER",
+					"SHADOW",
+					"SPIRIT"
+				],    
+				"FontName" : "outfit",
+				"FontSize": "8",
+				"FontStyle" : "Bold"
+			}
+		},
+		{
+			"Name" : "GoronStone",
+			"X" : "262",
+			"Y" : "224",
+			"Size" : "24, 24",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"Medallions/goron-stone-dark_32x32.png",
+				"Medallions/goron-stone_32x32.png"
+			],
+			"Label": {    
+				"TextCollection": [
+					"????",
+					"FREE",
+					"DEKU",
+					"DC",
+					"JABU",
+					"FOREST",
+					"FIRE",
+					"WATER",
+					"SHADOW",
+					"SPIRIT"
+				],    
+				"FontName" : "outfit",
+				"FontSize": "8",
+				"FontStyle" : "Bold"
+			}
+		},
+		{
+			"Name" : "ZoraStone",
+			"X" : "300",
+			"Y" : "224",
+			"Size" : "24, 24",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"Medallions/zora-stone-dark_32x32.png",
+				"Medallions/zora-stone_32x32.png"
+			],
+			"Label": {    
+				"TextCollection": [
+					"????",
+					"FREE",
+					"DEKU",
+					"DC",
+					"JABU",
+					"FOREST",
+					"FIRE",
+					"WATER",
+					"SHADOW",
+					"SPIRIT"
+				],    
+				"FontName" : "outfit",
+				"FontSize": "8",
+				"FontStyle" : "Bold"
+			}
+		}
+		],
+	"GoMode": [
+		{
+			"Name" : "GoMode",
+			"X" : "170",
+			"Y" : "130",
+			"Size" : "24, 24",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"go-mode-bw_32x32.png",
+				"go-mode_32x32.png"
+			],
+			"BackgroundImage" : "go-mode-background.png"
+		}
+	],
+	"GuaranteedHints" : [
+		{
+			"Name" : "SkulltulasHint_30",
+			"X" : "290",
+			"Y" : "390",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"Hints/30-gold-skulltula_32x32.png"
+			]
+		},
+		{
+			"Name" : "SkulltulasHint_40",
+			"X" : "290",
+			"Y" : "415",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"Hints/40-gold-skulltula_32x32.png"
+			]
+		},
+		{
+			"Name" : "SkulltulasHint_50",
+			"X" : "290",
+			"Y" : "440",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"Hints/50-gold-skulltula_32x32.png"
+			]
+		},
+		{
+			"Name" : "SkulltulasHint",
+			"X" : "290",
+			"Y" : "390",
+			"Size" : "24, 24",
+			"Visible" : "false",
+			"ImageCollection" : [
+				"gold-skulltula_32x32.png"
+			]
+		},
+		{
+			"Name" : "NocHint",
+			"X" : "286",
+			"Y" : "420",
+			"Size" : "24, 24",
+			"Visible" : "false",
+			"ImageCollection" : [
+				"Songs/nocturne_32x32.png"
+			]
+		},
+		
+		{
+			"Name" : "BiggoronHint",
+			"X" : "215",
+			"Y" : "390",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"Hints/biggoron_32x32.png"
+			]
+		},
+		{
+			"Name" : "oot_item",
+			"X" : "286",
+			"Y" : "480",
+			"Size" : "24, 24",
+			"Visible" : "false",
+			"ImageCollection" : [
+				"ocarina_32x32.png"
+			]
+		},		
+		{
+			"Name" : "FrogsHint",
+			"X" : "215",
+			"Y" : "415",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"Hints/frogs_32x32.png"
+			]
+		},		
+		{
+			"Name" : "OcarinaOfTimeHint",
+			"X" : "286",
+			"Y" : "450",
+			"Size" : "24, 24",
+			"Visible" : "false",
+			"ImageCollection" : [
+				"ocarina-of-time_32x32.png"
+			]
+		},
+		{
+			"Name" : "Mask_hint",
+			"X" : "215",
+			"Y" : "440",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"skull-mask_32x32.png"
+			]
+		},
+		
+	],
+	"GossipStones" : [
+		{
+			"Name" : "SkulltulasHint_30_GossipStone",
+			"X" : "320",
+			"Y" : "390",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "SkulltulasHint_40_GossipStone",
+			"X" : "320",
+			"Y" : "415",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "SkulltulasHint_50_GossipStone",
+			"X" : "320",
+			"Y" : "440",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "SkullMaskHint_GossipStone",
+			"X" : "242",
+			"Y" : "440",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "BiggoronHint_GossipStone",
+			"X" : "242",
+			"Y" : "390",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "FrogsHint_GossipStone",
+			"X" : "242",
+			"Y" : "415",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "OcarinaOfTimeHint_GossipStone",
+			"X" : "325",
+			"Y" : "460",
+			"Size" : "24, 24",
+			"Visible" : "false",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "SkullHint_GossipStone1",
+			"X" : "208",
+			"Y" : "510",
+			"Size" : "24, 24",
+			"Visible" : "false",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "SkullHint_GossipStone2",
+			"X" : "236",
+			"Y" : "510",
+			"Size" : "24, 24",
+			"Visible" : "false",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "SkullHint_GossipStone3",
+			"X" : "264",
+			"Y" : "510",
+			"Size" : "24, 24",
+			"Visible" : "false",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "SkullHint_GossipStone4",
+			"X" : "292",
+			"Y" : "510",
+			"Size" : "24, 24",
+			"Visible" : "false",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "SkullHint_GossipStone5",
+			"X" : "320",
+			"Y" : "510",
+			"Size" : "24, 24",
+			"Visible" : "false",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "SometimesHint1_GossipStone",
+			"X" : "140",
+			"Y" : "465",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"key_32x32.png",
+				"bk_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "SometimesHint2_GossipStone",
+			"X" : "140",
+			"Y" : "490",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"key_32x32.png",
+				"bk_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "SometimesHint3_GossipStone",
+			"X" : "140",
+			"Y" : "515",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"key_32x32.png",
+				"bk_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "SometimesHint4_GossipStone",
+			"X" : "140",
+			"Y" : "540",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"key_32x32.png",
+				"bk_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "SometimesHint5_GossipStone",
+			"X" : "320",
+			"Y" : "465",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"key_32x32.png",
+				"bk_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "SometimesHint6_GossipStone",
+			"X" : "320",
+			"Y" : "490",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"key_32x32.png",
+				"bk_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "SometimesHint7_GossipStone",
+			"X" : "320",
+			"Y" : "515",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"key_32x32.png",
+				"bk_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "SometimesHint7bis_GossipStone",
+			"X" : "345",
+			"Y" : "515",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"key_32x32.png",
+				"bk_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "SometimesHint8_GossipStone",
+			"X" : "320",
+			"Y" : "540",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"key_32x32.png",
+				"bk_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "SometimesHint8bis_GossipStone",
+			"X" : "345",
+			"Y" : "540",
+			"Size" : "22, 22",
+			"Visible" : "true",
+			"ImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"key_32x32.png",
+				"bk_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		],
+	"SometimesHints" : [
+		{
+			"Name" : "SometimesHint1",
+			"X" : "10",
+			"Y" : "465",
+			"Visible" : "true",
+			"BackColor" : "64,64,64",
+			"FontName" : "outfit",
+			"FontSize" : "8",
+			"FontStyle" : "regular",
+			"FontColor" : "White",
+			"Width" : "125",
+			"Height" : "22"
+		},
+		{
+			"Name" : "SometimesHint2",
+			"X" : "10",
+			"Y" : "490",
+			"Visible" : "true",
+			"BackColor" : "64,64,64",
+			"FontName" : "outfit",
+			"FontSize" : "8",
+			"FontStyle" : "regular",
+			"FontColor" : "White",
+			"Width" : "125",
+			"Height" : "22"
+		},
+		{
+			"Name" : "SometimesHint3",
+			"X" : "10",
+			"Y" : "515",
+			"Visible" : "true",
+			"BackColor" : "64,64,64",
+			"FontName" : "outfit",
+			"FontSize" : "8",
+			"FontStyle" : "regular",
+			"FontColor" : "White",
+			"Width" : "125",
+			"Height" : "22"
+		},
+		{
+			"Name" : "SometimesHint4",
+			"X" : "10",
+			"Y" : "540",
+			"Visible" : "true",
+			"BackColor" : "64,64,64",
+			"FontName" : "outfit",
+			"FontSize" : "8",
+			"FontStyle" : "regular",
+			"FontColor" : "White",
+			"Width" : "125",
+			"Height" : "22"
+		},
+		{
+			"Name" : "SometimesHint5",
+			"X" : "190",
+			"Y" : "465",
+			"Visible" : "true",
+			"BackColor" : "64,64,64",
+			"FontName" : "outfit",
+			"FontSize" : "8",
+			"FontStyle" : "regular",
+			"FontColor" : "White",
+			"Width" : "125",
+			"Height" : "22"
+		},
+		{
+			"Name" : "SometimesHint6",
+			"X" : "190",
+			"Y" : "490",
+			"Visible" : "true",
+			"BackColor" : "64,64,64",
+			"FontName" : "outfit",
+			"FontSize" : "8",
+			"FontStyle" : "regular",
+			"FontColor" : "White",
+			"Width" : "125",
+			"Height" : "22"
+		},
+		{
+			"Name" : "SometimesHint7",
+			"X" : "190",
+			"Y" : "515",
+			"Visible" : "true",
+			"BackColor" : "64,64,64",
+			"FontName" : "outfit",
+			"FontSize" : "8",
+			"FontStyle" : "regular",
+			"FontColor" : "White",
+			"Width" : "125",
+			"Height" : "22"
+		},
+		{
+			"Name" : "SometimesHint8",
+			"X" : "190",
+			"Y" : "540",
+			"Visible" : "true",
+			"BackColor" : "64,64,64",
+			"FontName" : "outfit",
+			"FontSize" : "8",
+			"FontStyle" : "regular",
+			"FontColor" : "White",
+			"Width" : "125",
+			"Height" : "22"
+		},
+
+	],
+	"PanelWoth" : [
+		{
+			"Name" : "MainPanelWoth",
+			"X" : "30",
+			"Y" : "265",
+			"Visible" : "true",
+			"BackColor" : "10, 20, 22",
+			"Width" : "300",
+			"Height" : "100",
+			"NbMaxRows" : "5",
+			"IsScrollable" : "false",
+			
+			"TextBoxName" : "TextBox_MainPanelWoth",
+			"TextBoxBackColor" : "43, 123, 123",
+			"TextBoxFontName" : "outfit",
+			"TextBoxFontSize" : "11",
+			"TextBoxFontStyle" : "bold",
+			"TextBoxWidth" : "190",
+			"TextBoxHeight" : "20",
+			"TextBoxText" : ":: Way of the Hero ::",
+			
+			"LabelColor": "White",
+			"LabelBackColor" : "CadetBlue",
+			"LabelFontName" : "outfit",
+			"LabelFontSize" : "10",
+			"LabelFontStyle" : "bold",
+			"LabelWidth" : "190",
+			"LabelHeight" : "20",
+			
+			"GossipStoneSize" : "20, 20",
+			"GossipStoneImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		},
+		{
+			"Name" : "PanelNotes",
+			"X" : "0",
+			"Y" : "580",
+			"Visible" : "true",
+			"BackColor" : "64, 64, 64",
+			"Width" : "360",
+			"Height" : "270",
+			"NbMaxRows" : "20",
+			"IsScrollable" : "true",
+			
+			"TextBoxName" : "TextBox_MainPanelWoth",
+			"TextBoxBackColor" : "64, 64, 64",
+			"TextBoxFontName" : "outfit",
+			"TextBoxFontSize" : "9",
+			"TextBoxFontStyle" : "regular",
+			"TextBoxWidth" : "205",
+			"TextBoxHeight" : "18",
+			"TextBoxText" : ":: Notes ::",
+			
+			"LabelColor": "White",
+			"LabelBackColor" : "Black",
+			"LabelFontName" : "outfit",
+			"LabelFontSize" : "10",
+			"LabelFontStyle" : "regular",
+			"LabelWidth" : "205",
+			"LabelHeight" : "18",
+			
+			"GossipStoneSize" : "20, 20",
+			"GossipStoneImageCollection" : [
+				"gossip-stone-bw_32x32.png",
+				"sold-out_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-big-poe_32x32.png"
+			]
+		}
+
+	],
+	
+	"PanelBarren" : [
+		{
+			"Name" : "MainPanelBarren",
+			"X" : "3",
+			"Y" : "370",
+			"Visible" : "true",
+			"BackColor" : "10, 20, 22",
+			"Width" : "170",
+			"Height" : "40",
+			"NbMaxRows" : "2",
+			"IsScrollable" : "false",
+			
+			"TextBoxName" : "TextBox_MainPanelWoth",
+			"TextBoxBackColor" : "239, 93, 92",
+			"TextBoxFontName" : "outfit",
+			"TextBoxFontSize" : "10",
+			"TextBoxFontStyle" : "bold",
+			"TextBoxWidth" : "182",
+			"TextBoxHeight" : "20",
+			"TextBoxText" : ":: Barren ::",
+			
+			"LabelColor": "White",
+			"LabelBackColor" : "IndianRed",
+			"LabelFontName" : "outfit",
+			"LabelFontSize" : "10",
+			"LabelFontStyle" : "bold",
+			"LabelWidth" : "200",
+			"LabelHeight" : "20"
+		}
+	],
+	"Chronometers" : [
+		{
+			"Name" : "MainChronometer",
+			"X" : "56",
+			"Y" : "740",
+			"Visible" : "false",
+			"FontName" : "Calibri",
+			"FontSize" : "36",
+			"FontStyle" : "Bold",
+			"FontColor" : "White"
+		}
+	],
+
+}
