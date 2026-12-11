@@ -1,0 +1,122 @@
+{
+	"AppSize": {
+		"DefaultSongs": {
+			"Size": "32,32",
+			"Visible": "true",
+			"TinyImageCollection": [
+				"Songs/no-song_16x16.png",
+				"Songs/check-song_16x16.png"
+			]
+		}
+	},
+	"Songs": [
+		{
+			"Name": "ZeldasLullaby",
+			"X": 0,
+			"Y": 0,
+			"ImageCollection": [
+				"Songs/zeldas-lullaby-bw_32x32.png",
+				"Songs/zeldas-lullaby_32x32.png"
+			]
+		},
+		{
+			"Name": "EponasSong",
+			"X": 0,
+			"Y": 56,
+			"ImageCollection": [
+				"Songs/epona-bw_32x32.png",
+				"Songs/epona_32x32.png"
+			]
+		},
+		{
+			"Name": "SariasSong",
+			"X": 0,
+			"Y": 112,
+			"ImageCollection": [
+				"Songs/saria-bw_32x32.png",
+				"Songs/saria_32x32.png"
+			]
+		},
+		{
+			"Name": "SunsSong",
+			"X": 0,
+			"Y": 168,
+			"ImageCollection": [
+				"Songs/suns-song-bw_32x32.png",
+				"Songs/suns-song_32x32.png"
+			]
+		},
+		{
+			"Name": "SongOfTime",
+			"X": 0,
+			"Y": 224,
+			"ImageCollection": [
+				"Songs/song-of-time-bw_32x32.png",
+				"Songs/song-of-time_32x32.png"
+			]
+		},
+		{
+			"Name": "SongOfStorms",
+			"X": 0,
+			"Y": 280,
+			"ImageCollection": [
+				"Songs/song-of-storms-bw_32x32.png",
+				"Songs/song-of-storms_32x32.png"
+			]
+		},
+		{
+			"Name": "Minuet",
+			"X": 0,
+			"Y": 336,
+			"ImageCollection": [
+				"Songs/minuet-bw_32x32.png",
+				"Songs/minuet_32x32.png"
+			]
+		},
+		{
+			"Name": "Bolero",
+			"X": 0,
+			"Y": 392,
+			"ImageCollection": [
+				"Songs/bolero-bw_32x32.png",
+				"Songs/bolero_32x32.png"
+			]
+		},
+		{
+			"Name": "Serenade",
+			"X": 0,
+			"Y": 448,
+			"ImageCollection": [
+				"Songs/serenade-bw_32x32.png",
+				"Songs/serenade_32x32.png"
+			]
+		},
+		{
+			"Name": "Nocturne",
+			"X": 0,
+			"Y": 504,
+			"ImageCollection": [
+				"Songs/nocturne-bw_32x32.png",
+				"Songs/nocturne_32x32.png"
+			]
+		},
+		{
+			"Name": "Requiem",
+			"X": 0,
+			"Y": 560,
+			"ImageCollection": [
+				"Songs/requiem-bw_32x32.png",
+				"Songs/requiem_32x32.png"
+			]
+		},
+		{
+			"Name": "Prelude",
+			"X": 0,
+			"Y": 616,
+			"ImageCollection": [
+				"Songs/prelude-bw_32x32.png",
+				"Songs/prelude_32x32.png"
+			]
+		}
+	]
+}

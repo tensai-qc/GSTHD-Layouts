@@ -1,729 +1,105 @@
 {
 	"Sometimes": "Hints/tensai_scrubs",
 	"AppSize": {
-		"DefaultPathGoalCount": 1,
 		"Width": "538",
 		"Height": "740",
 		"BackgroundColor": "#1e1e1e",
-		"DefaultDungeonNames": {
-			"TextCollection": [
-				"????",
-				"FREE",
-				"DEKU",
-				"DC",
-				"JABU",
-				"FOREST",
-				"FIRE",
-				"WATER",
-				"SHADOW",
-				"SPIRIT"
-			],
-			"DefaultValue": "0"
-		},
 		"DefaultSometimesHints": {
-			"Visible": "true",
-			"BackColor": "48,48,48",
-			"FontName": "Calibri",
-			"FontSize": "13",
-			"FontStyle": "Bold",
-			"FontColor": "White",
-			"BorderColor": "#cacaca",
-			"Width": "200",
 			"Height": "26"
 		},
-		"DefaultItems": {
-			"Size": "32, 32",
-			"Visible": "true",
-			"CountPosition": "0, 11",
-			"CountAlignment": "Right",
-			"FontName": "Consolas",
-			"FontSize": "11",
-			"FontStyle": "Bold",
-			"FontColor": "#D9D9D9",
-			"CountMaxFontColor": "#6AD600"
-		},
-		"DefaultSongs": {
-			"Size": "32,32",
-			"Visible": "true",
-			"TinyImageCollection": [
-				"Songs/no-song_16x16.png",
-				"Songs/check-song_16x16.png"
-			]
-		},
-		"DefaultMedallions": {
-			"Size": "48, 48",
-			"Visible": "true"
-		},
-		"DefaultGuaranteedHints": {
-			"Size": "32, 32",
-			"Visible": "true"
-		},
 		"DefaultGossipStones": {
-			"Size": "28, 28",
-			"Visible": "true"
+			"Size": "28, 28"
 		}
 	},
-	"Items": [
+	"Groups": [
 		{
-			"Name": "Boomerang",
-			"X": "16",
-			"Y": "96",
-			"ImageCollection": [
-				"boomerang-bw_32x32.png",
-				"boomerang_32x32.png"
-			]
-		},
-		{
-			"Name": "Bombchus",
-			"X": "96",
-			"Y": "56",
-			"ImageCollection": [
-				"bomb-chu-bw_32x32.png",
-				"bomb-chu_32x32.png"
-			]
-		},
-		{
-			"Name": "Lens",
-			"X": "56",
-			"Y": "96",
-			"ImageCollection": [
-				"lens_32x32.png"
-			]
-		},
-		{
-			"Name": "DinsFire",
-			"X": "212",
-			"Y": "16",
-			"ImageCollection": [
-				"dins-fire-bw_32x32.png",
-				"dins-fire_32x32.png"
-			]
-		},
-		{
-			"Name": "FaroresWind",
-			"X": "212",
-			"Y": "56",
-			"ImageCollection": [
-				"farores-wind_32x32.png"
-			]
-		},
-		{
-			"Name": "NayrusLove",
-			"X": "212",
-			"Y": "96",
-			"ImageCollection": [
-				"nayrus-love-bw_32x32.png",
-				"nayrus-love_32x32.png"
-			]
-		},
-		{
-			"Name": "Hookshot",
-			"X": "136",
-			"Y": "56",
-			"ImageCollection": [
-				"hookshot-bw_32x32.png",
-				"hookshot_32x32.png",
-				"longshot_32x32.png"
-			]
-		},
-		{
-			"Name": "Hammer",
-			"X": "136",
-			"Y": "96",
-			"ImageCollection": [
-				"hammer-bw_32x32.png",
-				"hammer_32x32.png"
-			]
-		},
-		{
-			"Name": "FireArrows",
-			"X": "176",
-			"Y": "16",
-			"ImageCollection": [
-				"fire-arrows-bw_32x32.png",
-				"fire-arrows_32x32.png"
-			]
-		},
-		{
-			"Name": "IceArrows",
-			"X": "176",
-			"Y": "56",
-			"ImageCollection": [
-				"ice-arrows-bw_32x32.png",
-				"ice-arrows_32x32.png"
-			]
-		},
-		{
-			"Name": "LightArrows",
-			"X": "176",
-			"Y": "96",
-			"ImageCollection": [
-				"light-arrows-bw_32x32.png",
-				"light-arrows_32x32.png"
-			]
-		},
-		{
-			"Name": "Ocarina",
-			"X": "56",
-			"Y": "56",
-			"ImageCollection": [
-				"ocarina_32x32.png",
-				"ocarina-of-time_32x32.png"
-			]
-		},
-		{
-			"Name": "IronBoots",
-			"X": "32",
-			"Y": "220",
-			"ImageCollection": [
-				"iron-boots-bw_32x32.png",
-				"iron-boots_32x32.png"
-			]
-		},
-		{
-			"Name": "HoverBoots",
-			"X": "72",
-			"Y": "220",
-			"ImageCollection": [
-				"hover-boots-bw_32x32.png",
-				"hover-boots_32x32.png"
-			]
-		},
-		{
-			"Name": "GoronTunic",
-			"X": "111",
-			"Y": "221",
-			"Size": "34, 34",
-			"ImageCollection": [
-				"goron-tunic-bw_32x32.png",
-				"goron-tunic_32x32.png"
-			]
-		},
-		{
-			"Name": "ZoraTunic",
-			"X": "151",
-			"Y": "221",
-			"Size": "34, 34",
-			"ImageCollection": [
-				"zora-tunic-bw_32x32.png",
-				"zora-tunic_32x32.png"
-			]
-		},
-		{
-			"Name": "Scale",
-			"X": "336",
-			"Y": "180",
-			"ImageCollection": [
-				"scale-bw_32x32.png",
-				"scale_32x32.png",
-				"golden-scale_32x32.png"
-			]
-		},
-		{
-			"Name": "Magic",
-			"X": "376",
-			"Y": "180",
-			"ImageCollection": [
-				"magic-bw_32x32.png",
-				"magic_32x32.png",
-				"double-magic_32x32.png"
-			]
-		},
-		{
-			"Name": "Strength",
-			"X": "296",
-			"Y": "180",
-			"ImageCollection": [
-				"strength-bw_32x32.png",
-				"strength_32x32.png",
-				"strength2_32x32.png",
-				"strength3_32x32.png"
-			]
-		},
-		{
-			"Name": "KS",
-			"X": "32",
-			"Y": "180",
-			"ImageCollection": [
-				"kokiri-sword-bw_32x32.png",
-				"kokiri-sword_32x32.png"
-			]
-		},
-		{
-			"Name": "BGS",
-			"X": "72",
-			"Y": "180",
-			"ImageCollection": [
-				"biggoron-sword-bw_32x32.png",
-				"biggoron-sword_32x32.png"
-			]
-		},
-		{
-			"Name": "HS",
-			"X": "112",
-			"Y": "180",
-			"ImageCollection": [
-				"hylian-shield_32x32.png"
-			]
-		},
-		{
-			"Name": "MS",
-			"X": "152",
-			"Y": "180",
-			"ImageCollection": [
-				"mirror-shield-bw_32x32.png",
-				"mirror-shield_32x32.png"
-			]
-		},
-		{
-			"Name": "Bottle1",
-			"X": "16",
-			"Y": "136",
-			"ImageCollection": [
-				"bottle-rutos-letter-bw_32x32.png",
-				"bottle-rutos-letter_32x32.png"
-			]
-		},
-		{
-			"Name": "Bottle2",
-			"X": "56",
-			"Y": "136",
-			"ImageCollection": [
-				"bottle-empty-bw_32x32.png",
-				"bottle-empty_32x32.png",
-				"bottle-milk_32x32.png",
-				"bottle-green_32x32.png",
-				"bottle-red_32x32.png",
-				"bottle-blue_32x32.png",
-				"bottle-fairy_32x32.png",
-				"bottle-bugs_32x32.png",
-				"bottle-poe_32x32.png",
-				"bottle-big-poe_32x32.png",
-				"bottle-blue-fire_32x32.png",
-				"bottle-fish_32x32.png"
-			]
-		},
-		{
-			"Name": "Bottle3",
-			"X": "96",
-			"Y": "136",
-			"ImageCollection": [
-				"bottle-empty-bw_32x32.png",
-				"bottle-empty_32x32.png",
-				"bottle-milk_32x32.png",
-				"bottle-green_32x32.png",
-				"bottle-red_32x32.png",
-				"bottle-blue_32x32.png",
-				"bottle-fairy_32x32.png",
-				"bottle-bugs_32x32.png",
-				"bottle-poe_32x32.png",
-				"bottle-big-poe_32x32.png",
-				"bottle-blue-fire_32x32.png",
-				"bottle-fish_32x32.png"
-			]
-		},
-		{
-			"Name": "Bottle4",
-			"X": "136",
-			"Y": "136",
-			"ImageCollection": [
-				"bottle-empty-bw_32x32.png",
-				"bottle-empty_32x32.png",
-				"bottle-milk_32x32.png",
-				"bottle-green_32x32.png",
-				"bottle-red_32x32.png",
-				"bottle-blue_32x32.png",
-				"bottle-fairy_32x32.png",
-				"bottle-bugs_32x32.png",
-				"bottle-poe_32x32.png",
-				"bottle-big-poe_32x32.png",
-				"bottle-blue-fire_32x32.png",
-				"bottle-fish_32x32.png"
-			]
-		},
-		{
-			"Name": "BiggoronItems",
-			"X": "174",
-			"Y": "138",
-			"ImageCollection": [
-				"claim-check-bw_32x32.png",
-				"claim-check_32x32.png"
-			]
-		},
-		{
-			"Name": "MaskItems",
-			"X": "212",
-			"Y": "138",
-			"ImageCollection": [
-				"zeldas-letter_32x32.png",
-				"keaton-mask_32x32.png",
-				"skull-mask_32x32.png",
-				"spooky-mask_32x32.png",
-				"bunny-hood_32x32.png",
-				"mask-of-truth_32x32.png",
-				"goron-mask_32x32.png",
-				"zora-mask_32x32.png",
-				"gerudo-mask_32x32.png"
-			]
-		},
-		{
-			"Name": "GerudoCard",
-			"X": "376",
-			"Y": "220",
-			"ImageCollection": [
-				"gerudo-card-bw_32x32.png",
-				"gerudo-card_32x32.png"
-			]
-		},
-		{
-			"Name": "SOA",
-			"X": "296",
-			"Y": "220",
-			"ImageCollection": [
-				"stone-of-agony-bw_32x32.png",
-				"stone-of-agony_32x32.png"
-			]
-		},
-		{
-			"Name": "DD",
-			"X": "336",
-			"Y": "220",
-			"ImageCollection": [
-				"double-defense_32x32.png"
-			]
-		},
-		{
-			"Name": "Slingshot",
-			"X": "16",
-			"Y": "56",
-			"ImageCollection": [
-				"slingshot-bw_32x32.png",
-				"slingshot_32x32.png"
+			"Name": "Items",
+			"Template": "Templates/Tensai/items.json",
+			"X": 16,
+			"Y": 16,
+			"Items": [
+				{
+					"Name": "FaroresWind",
+					"ImageCollection": [
+						"farores-wind_32x32.png"
+					]
+				},
+				{
+					"Name": "Lens",
+					"ImageCollection": [
+						"lens_32x32.png"
+					]
+				},
+				{
+					"Name": "BiggoronItems",
+					"ImageCollection": [
+						"claim-check-bw_32x32.png",
+						"claim-check_32x32.png"
+					]
+				}
 			],
-			"Step": "10",
-			"CountMin": "20",
-			"CountMax": "50",
-			"HideMin": "true"
-		},
-		{
-			"Name": "Beans",
-			"X": "96",
-			"Y": "96",
-			"ImageCollection": [
-				"beans-bw_32x32.png",
-				"beans_32x32.png"
+			"CollectedItems": [
+				{
+					"Name": "CollectedSkulls",
+					"Y": 204,
+					"CountMax": "30"
+				}
 			],
-			"CountPosition": "-1, 11",
-			"Step": "1",
-			"CountMin": "0",
-			"CountMax": "9",
-			"HideMin": "true"
-		},
-		{
-			"Name": "Nuts",
-			"X": "56",
-			"Y": "16",
-			"ImageCollection": [
-				"nuts_32x32.png"
-			],
-			"Step": "10",
-			"CountMin": "20",
-			"CountMax": "40"
-		},
-		{
-			"Name": "Sticks",
-			"X": "16",
-			"Y": "16",
-			"ImageCollection": [
-				"sticks_32x32.png"
-			],
-			"Step": "10",
-			"CountMin": "10",
-			"CountMax": "30"
-		},
-		{
-			"Name": "Bombs",
-			"X": "96",
-			"Y": "16",
-			"ImageCollection": [
-				"bombs-bw_32x32.png",
-				"bombs_32x32.png"
-			],
-			"Step": "10",
-			"CountMin": "10",
-			"CountMax": "40",
-			"HideMin": "true"
-		},
-		{
-			"Name": "Bow",
-			"X": "136",
-			"Y": "16",
-			"ImageCollection": [
-				"bow-bw_32x32.png",
-				"bow_32x32.png"
-			],
-			"Step": "10",
-			"CountMin": "20",
-			"CountMax": "50",
-			"HideMin": "true"
-		},
-		{
-			"Name": "Wallet",
-			"X": "415",
-			"Y": "179",
-			"Size": "34, 34",
-			"ImageCollection": [
-				"wallet-bw_32x32.png",
-				"wallet2_32x32.png",
-				"wallet3_32x32.png"
-			],
-			"Steps": [
-				"99",
-				"200",
-				"500"
-			],
-			"CountPosition": "1, 12"
-		}
-	],
-	"CollectedItems": [
-		{
-			"Name": "CollectedSkulls",
-			"X": "420",
-			"Y": "220",
-			"Size": "36, 36",
-			"ImageCollection": [
-				"collected-skulltulas-v2_32x32.png"
-			],
-			"CountPosition": "-4, 12",
-			"CountAlignment": "Right",
-			"FontSize": "13",
-			"CountMax": "30"
-		}
-	],
-	"Songs": [
-		{
-			"Name": "ZeldasLullaby",
-			"X": "476",
-			"Y": "10",
-			"ImageCollection": [
-				"Songs/zeldas-lullaby-bw_32x32.png",
-				"Songs/zeldas-lullaby_32x32.png"
-			],
-			"TinyImageCollection": [
-				"Songs/prelude_16x16.png"
+			"Groups": [
+				{
+					"Name": "Equipment",
+					"Y": 163,
+					"Items": [
+						{
+							"Name": "HS",
+							"ImageCollection": [
+								"hylian-shield_32x32.png"
+							]
+						},
+						{
+							"Name": "DD",
+							"ImageCollection": [
+								"double-defense_32x32.png"
+							]
+						}
+					]
+				},
+				{
+					"Name": "GoMode",
+					"Y": 178
+				}
 			]
 		},
 		{
-			"Name": "EponasSong",
-			"X": "476",
-			"Y": "66",
-			"ImageCollection": [
-				"Songs/epona-bw_32x32.png",
-				"Songs/epona_32x32.png"
+			"Name": "Songs",
+			"Template": "Templates/Tensai/songs.json",
+			"X": 476,
+			"Y": 12,
+			"Songs": [
+				{
+					"Name": "ZeldasLullaby",
+					"TinyImageCollection": [
+						"Songs/prelude_16x16.png"
+					]
+				},
+				{
+					"Name": "Prelude",
+					"ImageCollection": [
+						"Songs/prelude_32x32.png",
+						"Songs/prelude_32x32.png"
+					]
+				}
 			]
 		},
 		{
-			"Name": "SariasSong",
-			"X": "476",
-			"Y": "122",
-			"ImageCollection": [
-				"Songs/saria-bw_32x32.png",
-				"Songs/saria_32x32.png"
-			]
+			"Name": "Rewards",
+			"Template": "Templates/Tensai/rewards.json",
+			"X": 272,
+			"Y": 16
 		},
 		{
-			"Name": "SunsSong",
-			"X": "476",
-			"Y": "178",
-			"ImageCollection": [
-				"Songs/suns-song-bw_32x32.png",
-				"Songs/suns-song_32x32.png"
-			]
-		},
-		{
-			"Name": "SongOfTime",
-			"X": "476",
-			"Y": "234",
-			"ImageCollection": [
-				"Songs/song-of-time-bw_32x32.png",
-				"Songs/song-of-time_32x32.png"
-			]
-		},
-		{
-			"Name": "SongOfStorms",
-			"X": "476",
-			"Y": "290",
-			"ImageCollection": [
-				"Songs/song-of-storms-bw_32x32.png",
-				"Songs/song-of-storms_32x32.png"
-			]
-		},
-		{
-			"Name": "Minuet",
-			"X": "476",
-			"Y": "346",
-			"ImageCollection": [
-				"Songs/minuet-bw_32x32.png",
-				"Songs/minuet_32x32.png"
-			]
-		},
-		{
-			"Name": "Bolero",
-			"X": "476",
-			"Y": "402",
-			"ImageCollection": [
-				"Songs/bolero-bw_32x32.png",
-				"Songs/bolero_32x32.png"
-			]
-		},
-		{
-			"Name": "Serenade",
-			"X": "476",
-			"Y": "458",
-			"ImageCollection": [
-				"Songs/serenade-bw_32x32.png",
-				"Songs/serenade_32x32.png"
-			]
-		},
-		{
-			"Name": "Nocturne",
-			"X": "476",
-			"Y": "514",
-			"ImageCollection": [
-				"Songs/nocturne-bw_32x32.png",
-				"Songs/nocturne_32x32.png"
-			]
-		},
-		{
-			"Name": "Requiem",
-			"X": "476",
-			"Y": "570",
-			"ImageCollection": [
-				"Songs/requiem-bw_32x32.png",
-				"Songs/requiem_32x32.png"
-			]
-		},
-		{
-			"Name": "Prelude",
-			"X": "476",
-			"Y": "626",
-			"ImageCollection": [
-				"Songs/prelude_32x32.png",
-				"Songs/prelude_32x32.png"
-			]
-		}
-	],
-	"Medallions": [
-		{
-			"Name": "GreenMedallion",
-			"X": "272",
-			"Y": "16",
-			"ImageCollection": [
-				"Medallions/green-medallion-bw_32x32.png",
-				"Medallions/green-medallion_32x32.png"
-			],
-			"Label": {
-				"FontSize": "10.5pt"
-			}
-		},
-		{
-			"Name": "RedMedallion",
-			"X": "336",
-			"Y": "16",
-			"ImageCollection": [
-				"Medallions/red-medallion-bw_32x32.png",
-				"Medallions/red-medallion_32x32.png"
-			],
-			"Label": {
-				"FontSize": "10.5pt"
-			}
-		},
-		{
-			"Name": "BlueMedallion",
-			"X": "402",
-			"Y": "16",
-			"ImageCollection": [
-				"Medallions/blue-medallion-bw_32x32.png",
-				"Medallions/blue-medallion_32x32.png"
-			],
-			"Label": {
-				"FontSize": "10.5pt"
-			}
-		},
-		{
-			"Name": "PurpleMedallion",
-			"X": "272",
-			"Y": "72",
-			"ImageCollection": [
-				"Medallions/purple-medallion-bw_32x32.png",
-				"Medallions/purple-medallion_32x32.png"
-			],
-			"Label": {
-				"FontSize": "10.5pt"
-			}
-		},
-		{
-			"Name": "OrangeMedallion",
-			"X": "336",
-			"Y": "72",
-			"ImageCollection": [
-				"Medallions/orange-medallion-bw_32x32.png",
-				"Medallions/orange-medallion_32x32.png"
-			],
-			"Label": {
-				"FontSize": "10.5pt"
-			}
-		},
-		{
-			"Name": "YellowMedallion",
-			"X": "402",
-			"Y": "72",
-			"ImageCollection": [
-				"Medallions/yellow-medallion-bw_32x32.png",
-				"Medallions/yellow-medallion_32x32.png"
-			],
-			"Label": {
-				"FontSize": "10.5pt"
-			}
-		},
-		{
-			"Name": "KokiriStone",
-			"X": "288",
-			"Y": "128",
-			"Size": "32, 32",
-			"ImageCollection": [
-				"Medallions/kokiri-stone-bw_32x32.png",
-				"Medallions/kokiri-stone_32x32.png"
-			],
-			"Label": {
-				"FontSize": "10pt"
-			}
-		},
-		{
-			"Name": "GoronStone",
-			"X": "344",
-			"Y": "128",
-			"Size": "32, 32",
-			"ImageCollection": [
-				"Medallions/goron-stone-bw_32x32.png",
-				"Medallions/goron-stone_32x32.png"
-			],
-			"Label": {
-				"FontSize": "10pt"
-			}
-		},
-		{
-			"Name": "ZoraStone",
-			"X": "402",
-			"Y": "128",
-			"Size": "32, 32",
-			"ImageCollection": [
-				"Medallions/zora-stone-bw_32x32.png",
-				"Medallions/zora-stone_32x32.png"
-			],
-			"Label": {
-				"FontSize": "10pt"
-			}
+			"Name": "Always",
+			"Template": "Templates/Tensai/hints.json"
 		}
 	],
 	"GuaranteedHints": [
@@ -930,21 +306,6 @@
 			"Y": "296"
 		}
 	],
-	"GoMode": [
-		{
-			"Name": "GoMode",
-			"X": "218",
-			"Y": "194",
-			"Size": "44, 44",
-			"Visible": "true",
-			"ImageCollection": [
-				"go-mode-bw_32x32.png",
-				"go-mode_32x32.png"
-			],
-			"BackgroundImage": "go-mode-background.png",
-			"BackgroundImageIntensity": "2.0"
-		}
-	],
 	"SometimesHints": [
 		{
 			"Name": "SometimesHint1",
@@ -992,23 +353,14 @@
 			"Name": "MainPanelBarren",
 			"X": "260",
 			"Y": "418",
-			"Visible": "true",
-			"BackColor": "48, 48, 48",
 			"Width": "200",
 			"Height": "96",
 			"NbMaxRows": "4",
-			"IsScrollable": "false",
-			"TextBoxBackColor": "64,64,64",
-			"TextBoxFontName": "Calibri",
 			"TextBoxFontSize": "13",
-			"TextBoxFontStyle": "Bold",
 			"TextBoxWidth": "200",
 			"TextBoxHeight": "24",
-			"LabelColor": "White",
 			"LabelBackColor": "IndianRed",
-			"LabelFontName": "Calibri",
 			"LabelFontSize": "11",
-			"LabelFontStyle": "Bold",
 			"LabelWidth": "200",
 			"LabelHeight": "24"
 		}
@@ -1018,22 +370,13 @@
 			"Name": "MainPanelWoth",
 			"X": "16",
 			"Y": "528",
-			"Visible": "true",
-			"BackColor": "48, 48, 48",
 			"Width": "444",
 			"Height": "150",
 			"NbMaxRows": "5",
-			"IsScrollable": "false",
-			"TextBoxBackColor": "64,64,64",
-			"TextBoxFontName": "Calibri",
 			"TextBoxFontSize": "16",
-			"TextBoxFontStyle": "Bold",
 			"TextBoxHeight": "30",
-			"LabelColor": "White",
 			"LabelBackColor": "CadetBlue",
-			"LabelFontName": "Calibri",
 			"LabelFontSize": "13.5pt",
-			"LabelFontStyle": "Bold",
 			"LabelHeight": "30",
 			"GossipStoneCount": 5,
 			"GossipStoneSize": "30, 30",

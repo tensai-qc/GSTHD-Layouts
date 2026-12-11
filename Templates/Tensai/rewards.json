@@ -1,0 +1,136 @@
+{
+	"AppSize": {
+		"DefaultMedallions": {
+			"Size": "48, 48",
+			"Visible": "true"
+		},
+		"DefaultDungeonNames": {
+			"TextCollection": [
+				"????",
+				"FREE",
+				"DEKU",
+				"DC",
+				"JABU",
+				"FOREST",
+				"FIRE",
+				"WATER",
+				"SHADOW",
+				"SPIRIT"
+			],
+			"DefaultValue": "0"
+		}
+	},
+	"Medallions": [
+		{
+			"Name": "GreenMedallion",
+			"X": 0,
+			"Y": 0,
+			"ImageCollection": [
+				"Medallions/green-medallion-bw_32x32.png",
+				"Medallions/green-medallion_32x32.png"
+			],
+			"Label": {
+				"FontSize": "10.5pt"
+			}
+		},
+		{
+			"Name": "RedMedallion",
+			"X": 64,
+			"Y": 0,
+			"ImageCollection": [
+				"Medallions/red-medallion-bw_32x32.png",
+				"Medallions/red-medallion_32x32.png"
+			],
+			"Label": {
+				"FontSize": "10.5pt"
+			}
+		},
+		{
+			"Name": "BlueMedallion",
+			"X": 130,
+			"Y": 0,
+			"ImageCollection": [
+				"Medallions/blue-medallion-bw_32x32.png",
+				"Medallions/blue-medallion_32x32.png"
+			],
+			"Label": {
+				"FontSize": "10.5pt"
+			}
+		},
+		{
+			"Name": "PurpleMedallion",
+			"X": 0,
+			"Y": 56,
+			"ImageCollection": [
+				"Medallions/purple-medallion-bw_32x32.png",
+				"Medallions/purple-medallion_32x32.png"
+			],
+			"Label": {
+				"FontSize": "10.5pt"
+			}
+		},
+		{
+			"Name": "OrangeMedallion",
+			"X": 64,
+			"Y": 56,
+			"ImageCollection": [
+				"Medallions/orange-medallion-bw_32x32.png",
+				"Medallions/orange-medallion_32x32.png"
+			],
+			"Label": {
+				"FontSize": "10.5pt"
+			}
+		},
+		{
+			"Name": "YellowMedallion",
+			"X": 130,
+			"Y": 56,
+			"ImageCollection": [
+				"Medallions/yellow-medallion-bw_32x32.png",
+				"Medallions/yellow-medallion_32x32.png"
+			],
+			"Label": {
+				"FontSize": "10.5pt"
+			}
+		},
+		{
+			"Name": "KokiriStone",
+			"X": 16,
+			"Y": 112,
+			"Size": "32, 32",
+			"ImageCollection": [
+				"Medallions/kokiri-stone-bw_32x32.png",
+				"Medallions/kokiri-stone_32x32.png"
+			],
+			"Label": {
+				"FontSize": "10pt"
+			}
+		},
+		{
+			"Name": "GoronStone",
+			"X": 72,
+			"Y": 112,
+			"Size": "32, 32",
+			"ImageCollection": [
+				"Medallions/goron-stone-bw_32x32.png",
+				"Medallions/goron-stone_32x32.png"
+			],
+			"Label": {
+				"FontSize": "10pt"
+			}
+		},
+		{
+			"Name": "ZoraStone",
+			"X": 130,
+			"Y": 112,
+			"Size": "32, 32",
+			"ImageCollection": [
+				"Medallions/zora-stone-bw_32x32.png",
+				"Medallions/zora-stone_32x32.png"
+			],
+			"Label": {
+				"FontSize": "10pt"
+			}
+		}
+	]
+}

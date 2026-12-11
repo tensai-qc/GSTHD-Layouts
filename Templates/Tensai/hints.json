@@ -1,0 +1,343 @@
+{
+	"AppSize": {
+		"DefaultSometimesHints": {
+			"Visible": "true",
+			"BackColor": "48,48,48",
+			"FontName": "Calibri",
+			"FontSize": "13",
+			"FontStyle": "Bold",
+			"FontColor": "White",
+			"BorderColor": "#cacaca",
+			"Width": "200",
+			"Height": "32"
+		},
+		"DefaultGuaranteedHints": {
+			"Size": "32, 32",
+			"Visible": "true"
+		},
+		"DefaultGossipStones": {
+			"Size": "32, 32",
+			"Visible": "true"
+		},
+		"DefaultPanelWoth": {
+			"Visible": "true",
+			"BackColor": "48, 48, 48",
+			"IsScrollable": "false",
+			"TextBoxBackColor": "64,64,64",
+			"TextBoxFontName": "Calibri",
+			"TextBoxFontStyle": "Bold",
+			"LabelColor": "White",
+			"LabelFontName": "Calibri",
+			"LabelFontStyle": "Bold"
+		},
+		"DefaultPanelBarren": {
+			"Visible": "true",
+			"BackColor": "48, 48, 48",
+			"IsScrollable": "false",
+			"TextBoxBackColor": "64,64,64",
+			"TextBoxFontName": "Calibri",
+			"TextBoxFontStyle": "Bold",
+			"LabelColor": "White",
+			"LabelFontName": "Calibri",
+			"LabelFontStyle": "Bold"
+		},
+		"DefaultPathGoalCount": 1
+	},
+	"Groups": [
+		{
+			"Name": "Skulls10",
+			"Visible": false,
+			"X": 0,
+			"Y": 0,
+			"GuaranteedHints": [
+				{
+					"Name": "SkulltulasHint_10",
+					"X": 0,
+					"Y": 0,
+					"ImageCollection": [
+						"Hints/10-gold-skulltula-v2_32x32.png"
+					]
+				}
+			],
+			"GossipStones": [
+				{
+					"Name": "SkulltulasHint_10_GossipStone",
+					"X": 36,
+					"Y": 2,
+					"ImageCollection": [
+						"gossip-stone-bw_32x32.png",
+						"sold-out_32x32.png"
+					]
+				}
+			]
+		},
+		{
+			"Name": "Skulls20",
+			"Visible": false,
+			"X": 0,
+			"Y": 0,
+			"GuaranteedHints": [
+				{
+					"Name": "SkulltulasHint_20",
+					"X": 0,
+					"Y": 0,
+					"ImageCollection": [
+						"Hints/20-gold-skulltula-v2_32x32.png"
+					]
+				}
+			],
+			"GossipStones": [
+				{
+					"Name": "SkulltulasHint_20_GossipStone",
+					"X": 36,
+					"Y": 2,
+					"ImageCollection": [
+						"gossip-stone-bw_32x32.png",
+						"sold-out_32x32.png"
+					]
+				}
+			]
+		},
+		{
+			"Name": "Skulls30",
+			"Visible": false,
+			"X": 0,
+			"Y": 0,
+			"GuaranteedHints": [
+				{
+					"Name": "SkulltulasHint_30",
+					"X": 0,
+					"Y": 0,
+					"ImageCollection": [
+						"Hints/30-gold-skulltula-v2_32x32.png"
+					]
+				}
+			],
+			"GossipStones": [
+				{
+					"Name": "SkulltulasHint_30_GossipStone",
+					"X": 36,
+					"Y": 2,
+					"ImageCollection": [
+						"gossip-stone-bw_32x32.png",
+						"sold-out_32x32.png"
+					]
+				}
+			]
+		},
+		{
+			"Name": "Skulls40",
+			"Visible": false,
+			"X": 0,
+			"Y": 40,
+			"GuaranteedHints": [
+				{
+					"Name": "SkulltulasHint_40",
+					"X": 0,
+					"Y": 0,
+					"ImageCollection": [
+						"Hints/40-gold-skulltula-v2_32x32.png"
+					]
+				}
+			],
+			"GossipStones": [
+				{
+					"Name": "SkulltulasHint_40_GossipStone",
+					"X": 36,
+					"Y": 2,
+					"ImageCollection": [
+						"gossip-stone-bw_32x32.png",
+						"sold-out_32x32.png"
+					]
+				}
+			]
+		},
+		{
+			"Name": "Skulls50",
+			"Visible": false,
+			"X": 0,
+			"Y": 80,
+			"GuaranteedHints": [
+				{
+					"Name": "SkulltulasHint_50",
+					"X": 0,
+					"Y": 0,
+					"ImageCollection": [
+						"Hints/50-gold-skulltula-v2_32x32.png"
+					]
+				}
+			],
+			"GossipStones": [
+				{
+					"Name": "SkulltulasHint_50_GossipStone",
+					"X": 36,
+					"Y": 2,
+					"ImageCollection": [
+						"gossip-stone-bw_32x32.png",
+						"sold-out_32x32.png"
+					]
+				}
+			]
+		},
+		{
+			"Name": "Nocturne",
+			"Visible": false,
+			"X": 0,
+			"Y": 122,
+			"GuaranteedHints": [
+				{
+					"Name": "NocturneHint",
+					"X": 0,
+					"Y": 0,
+					"ImageCollection": [
+						"Songs/nocturne_32x32.png"
+					]
+				}
+			],
+			"GossipStones": [
+				{
+					"Name": "NocturneHint_GossipStone",
+					"X": 36,
+					"Y": 0,
+					"ImageCollection": [
+						"gossip-stone-bw_32x32.png"
+					]
+				}
+			]
+		},
+		{
+			"Name": "SkullMask",
+			"Visible": false,
+			"X": 92,
+			"Y": 2,
+			"GuaranteedHints": [
+				{
+					"Name": "SkullMaskHint",
+					"X": 0,
+					"Y": 0,
+					"ImageCollection": [
+						"skull-mask_32x32.png"
+					]
+				}
+			],
+			"GossipStones": [
+				{
+					"Name": "SkullMaskHint_GossipStone",
+					"X": 36,
+					"Y": 0,
+					"ImageCollection": [
+						"gossip-stone-bw_32x32.png",
+						"sold-out_32x32.png"
+					]
+				}
+			]
+		},
+		{
+			"Name": "Biggoron",
+			"Visible": false,
+			"X": 92,
+			"Y": 42,
+			"GuaranteedHints": [
+				{
+					"Name": "BiggoronHint",
+					"X": 0,
+					"Y": 0,
+					"ImageCollection": [
+						"Hints/biggoron_32x32.png"
+					]
+				}
+			],
+			"GossipStones": [
+				{
+					"Name": "BiggoronHint_GossipStone",
+					"X": 36,
+					"Y": 0,
+					"ImageCollection": [
+						"gossip-stone-bw_32x32.png",
+						"sold-out_32x32.png"
+					]
+				}
+			]
+		},
+		{
+			"Name": "Frogs",
+			"Visible": false,
+			"X": 92,
+			"Y": 82,
+			"GuaranteedHints": [
+				{
+					"Name": "FrogsHint",
+					"X": 0,
+					"Y": 0,
+					"ImageCollection": [
+						"Hints/frogs_32x32.png"
+					]
+				}
+			],
+			"GossipStones": [
+				{
+					"Name": "FrogsHint_GossipStone",
+					"X": 36,
+					"Y": 0,
+					"ImageCollection": [
+						"gossip-stone-bw_32x32.png",
+						"sold-out_32x32.png"
+					]
+				}
+			]
+		},
+		{
+			"Name": "OcarinaOfTime",
+			"Visible": false,
+			"X": 92,
+			"Y": 122,
+			"GuaranteedHints": [
+				{
+					"Name": "OcarinaOfTimeHint",
+					"X": 0,
+					"Y": 0,
+					"ImageCollection": [
+						"ocarina-of-time_32x32.png"
+					]
+				}
+			],
+			"GossipStones": [
+				{
+					"Name": "OcarinaOfTimeHint_GossipStone",
+					"X": 36,
+					"Y": 0,
+					"ImageCollection": [
+						"gossip-stone-bw_32x32.png"
+					]
+				}
+			]
+		},
+		{
+			"Name": "MaskOfTruth",
+			"Visible": false,
+			"X": 0,
+			"Y": 0,
+			"GuaranteedHints": [
+				{
+					"Name": "MaskOfTruthHint",
+					"X": 0,
+					"Y": 0,
+					"ImageCollection": [
+						"mask-of-truth_32x32.png"
+					]
+				}
+			],
+			"GossipStones": [
+				{
+					"Name": "MaskOfTruthHint_GossipStone",
+					"X": 36,
+					"Y": 0,
+					"ImageCollection": [
+						"gossip-stone-bw_32x32.png",
+						"sold-out_32x32.png"
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,488 @@
+{
+	"AppSize": {
+		"DefaultItems": {
+			"Size": "32, 32",
+			"Visible": "true",
+			"CountPosition": "0, 11",
+			"CountAlignment": "Right",
+			"FontName": "Consolas",
+			"FontSize": "11",
+			"FontStyle": "Bold",
+			"FontColor": "#D9D9D9",
+			"CountMaxFontColor": "#6AD600"
+		}
+	},
+	"Items": [
+		{
+			"Name": "Sticks",
+			"X": 0,
+			"Y": 0,
+			"ImageCollection": [
+				"sticks_32x32.png"
+			],
+			"Step": "10",
+			"CountMin": "10",
+			"CountMax": "30"
+		},
+		{
+			"Name": "Nuts",
+			"X": 40,
+			"Y": 0,
+			"ImageCollection": [
+				"nuts_32x32.png"
+			],
+			"Step": "10",
+			"CountMin": "20",
+			"CountMax": "40"
+		},
+		{
+			"Name": "Bombs",
+			"X": 80,
+			"Y": 0,
+			"ImageCollection": [
+				"bombs-bw_32x32.png",
+				"bombs_32x32.png"
+			],
+			"Step": "10",
+			"CountMin": "10",
+			"CountMax": "40",
+			"HideMin": "true"
+		},
+		{
+			"Name": "Bow",
+			"X": 120,
+			"Y": 0,
+			"ImageCollection": [
+				"bow-bw_32x32.png",
+				"bow_32x32.png"
+			],
+			"Step": "10",
+			"CountMin": "20",
+			"CountMax": "50",
+			"HideMin": "true"
+		},
+		{
+			"Name": "FireArrows",
+			"X": 160,
+			"Y": 0,
+			"ImageCollection": [
+				"fire-arrows-bw_32x32.png",
+				"fire-arrows_32x32.png"
+			]
+		},
+		{
+			"Name": "DinsFire",
+			"X": 196,
+			"Y": 0,
+			"ImageCollection": [
+				"dins-fire-bw_32x32.png",
+				"dins-fire_32x32.png"
+			]
+		},
+		{
+			"Name": "Slingshot",
+			"X": 0,
+			"Y": 40,
+			"ImageCollection": [
+				"slingshot-bw_32x32.png",
+				"slingshot_32x32.png"
+			],
+			"Step": "10",
+			"CountMin": "20",
+			"CountMax": "50",
+			"HideMin": "true"
+		},
+		{
+			"Name": "Ocarina",
+			"X": 40,
+			"Y": 40,
+			"ImageCollection": [
+				"ocarina_32x32.png",
+				"ocarina-of-time_32x32.png"
+			]
+		},
+		{
+			"Name": "Bombchus",
+			"X": 80,
+			"Y": 40,
+			"ImageCollection": [
+				"bomb-chu-bw_32x32.png",
+				"bomb-chu_32x32.png"
+			]
+		},
+		{
+			"Name": "Hookshot",
+			"X": 120,
+			"Y": 40,
+			"ImageCollection": [
+				"hookshot-bw_32x32.png",
+				"hookshot_32x32.png",
+				"longshot_32x32.png"
+			]
+		},
+		{
+			"Name": "IceArrows",
+			"X": 160,
+			"Y": 40,
+			"ImageCollection": [
+				"ice-arrows-bw_32x32.png",
+				"ice-arrows_32x32.png"
+			]
+		},
+		{
+			"Name": "FaroresWind",
+			"X": 196,
+			"Y": 40,
+			"ImageCollection": [
+				"farores-wind-bw_32x32.png",
+				"farores-wind_32x32.png"
+			]
+		},
+		{
+			"Name": "Boomerang",
+			"X": 0,
+			"Y": 80,
+			"ImageCollection": [
+				"boomerang-bw_32x32.png",
+				"boomerang_32x32.png"
+			]
+		},
+		{
+			"Name": "Lens",
+			"X": 40,
+			"Y": 80,
+			"ImageCollection": [
+				"lens-bw_32x32.png",
+				"lens_32x32.png"
+			]
+		},
+		{
+			"Name": "Beans",
+			"X": 80,
+			"Y": 80,
+			"ImageCollection": [
+				"beans-bw_32x32.png",
+				"beans_32x32.png"
+			],
+			"CountPosition": "-1, 11",
+			"Step": "1",
+			"CountMin": "0",
+			"CountMax": "9",
+			"HideMin": "true"
+		},
+		{
+			"Name": "Hammer",
+			"X": 120,
+			"Y": 80,
+			"ImageCollection": [
+				"hammer-bw_32x32.png",
+				"hammer_32x32.png"
+			]
+		},
+		{
+			"Name": "LightArrows",
+			"X": 160,
+			"Y": 80,
+			"ImageCollection": [
+				"light-arrows-bw_32x32.png",
+				"light-arrows_32x32.png"
+			]
+		},
+		{
+			"Name": "NayrusLove",
+			"X": 196,
+			"Y": 80,
+			"ImageCollection": [
+				"nayrus-love-bw_32x32.png",
+				"nayrus-love_32x32.png"
+			]
+		},
+		{
+			"Name": "Bottle1",
+			"X": 0,
+			"Y": 120,
+			"ImageCollection": [
+				"bottle-rutos-letter-bw_32x32.png",
+				"bottle-rutos-letter_32x32.png"
+			]
+		},
+		{
+			"Name": "Bottle2",
+			"X": 40,
+			"Y": 120,
+			"ImageCollection": [
+				"bottle-empty-bw_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-milk_32x32.png",
+				"bottle-green_32x32.png",
+				"bottle-red_32x32.png",
+				"bottle-blue_32x32.png",
+				"bottle-fairy_32x32.png",
+				"bottle-bugs_32x32.png",
+				"bottle-poe_32x32.png",
+				"bottle-big-poe_32x32.png",
+				"bottle-blue-fire_32x32.png",
+				"bottle-fish_32x32.png"
+			]
+		},
+		{
+			"Name": "Bottle3",
+			"X": 80,
+			"Y": 120,
+			"ImageCollection": [
+				"bottle-empty-bw_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-milk_32x32.png",
+				"bottle-green_32x32.png",
+				"bottle-red_32x32.png",
+				"bottle-blue_32x32.png",
+				"bottle-fairy_32x32.png",
+				"bottle-bugs_32x32.png",
+				"bottle-poe_32x32.png",
+				"bottle-big-poe_32x32.png",
+				"bottle-blue-fire_32x32.png",
+				"bottle-fish_32x32.png"
+			]
+		},
+		{
+			"Name": "Bottle4",
+			"X": 120,
+			"Y": 120,
+			"ImageCollection": [
+				"bottle-empty-bw_32x32.png",
+				"bottle-empty_32x32.png",
+				"bottle-milk_32x32.png",
+				"bottle-green_32x32.png",
+				"bottle-red_32x32.png",
+				"bottle-blue_32x32.png",
+				"bottle-fairy_32x32.png",
+				"bottle-bugs_32x32.png",
+				"bottle-poe_32x32.png",
+				"bottle-big-poe_32x32.png",
+				"bottle-blue-fire_32x32.png",
+				"bottle-fish_32x32.png"
+			]
+		},
+		{
+			"Name": "BiggoronItems",
+			"X": 158,
+			"Y": 122,
+			"ImageCollection": [
+				"prescription-bw_32x32.png",
+				"prescription_32x32.png",
+				"kz-frog_32x32.png",
+				"eye-drops_32x32.png",
+				"claim-check_32x32.png"
+			]
+		},
+		{
+			"Name": "MaskItems",
+			"X": 196,
+			"Y": 122,
+			"ImageCollection": [
+				"zeldas-letter_32x32.png",
+				"keaton-mask_32x32.png",
+				"skull-mask_32x32.png",
+				"spooky-mask_32x32.png",
+				"bunny-hood_32x32.png",
+				"mask-of-truth_32x32.png",
+				"goron-mask_32x32.png",
+				"zora-mask_32x32.png",
+				"gerudo-mask_32x32.png"
+			]
+		}
+	],
+	"CollectedItems": [
+		{
+			"Name": "CollectedSkulls",
+			"X": 404,
+			"Y": 208,
+			"Size": "36, 36",
+			"ImageCollection": [
+				"collected-skulltulas-v2_32x32.png"
+			],
+			"CountPosition": "-4, 12",
+			"CountAlignment": "Right",
+			"FontSize": "13",
+			"CountMax": "50"
+		}
+	],
+	"Groups": [
+		{
+			"Name": "Equipment",
+			"X": 16,
+			"Y": 167,
+			"Items": [
+				{
+					"Name": "KS",
+					"X": 0,
+					"Y": 1,
+					"ImageCollection": [
+						"kokiri-sword-bw_32x32.png",
+						"kokiri-sword_32x32.png"
+					]
+				},
+				{
+					"Name": "BGS",
+					"X": 40,
+					"Y": 1,
+					"ImageCollection": [
+						"biggoron-sword-bw_32x32.png",
+						"biggoron-sword_32x32.png"
+					]
+				},
+				{
+					"Name": "HS",
+					"X": 80,
+					"Y": 1,
+					"ImageCollection": [
+						"hylian-shield-bw_32x32.png",
+						"hylian-shield_32x32.png"
+					]
+				},
+				{
+					"Name": "MS",
+					"X": 120,
+					"Y": 1,
+					"ImageCollection": [
+						"mirror-shield-bw_32x32.png",
+						"mirror-shield_32x32.png"
+					]
+				},
+				{
+					"Name": "IronBoots",
+					"X": 0,
+					"Y": 41,
+					"ImageCollection": [
+						"iron-boots-bw_32x32.png",
+						"iron-boots_32x32.png"
+					]
+				},
+				{
+					"Name": "HoverBoots",
+					"X": 40,
+					"Y": 41,
+					"ImageCollection": [
+						"hover-boots-bw_32x32.png",
+						"hover-boots_32x32.png"
+					]
+				},
+				{
+					"Name": "GoronTunic",
+					"X": 79,
+					"Y": 42,
+					"Size": "34, 34",
+					"ImageCollection": [
+						"goron-tunic-bw_32x32.png",
+						"goron-tunic_32x32.png"
+					]
+				},
+				{
+					"Name": "ZoraTunic",
+					"X": 119,
+					"Y": 42,
+					"Size": "34, 34",
+					"ImageCollection": [
+						"zora-tunic-bw_32x32.png",
+						"zora-tunic_32x32.png"
+					]
+				},
+				{
+					"Name": "Strength",
+					"X": 264,
+					"Y": 1,
+					"ImageCollection": [
+						"strength-bw_32x32.png",
+						"strength_32x32.png",
+						"strength2_32x32.png",
+						"strength3_32x32.png"
+					]
+				},
+				{
+					"Name": "Scale",
+					"X": 304,
+					"Y": 1,
+					"ImageCollection": [
+						"scale-bw_32x32.png",
+						"scale_32x32.png",
+						"golden-scale_32x32.png"
+					]
+				},
+				{
+					"Name": "Magic",
+					"X": 344,
+					"Y": 1,
+					"ImageCollection": [
+						"magic-bw_32x32.png",
+						"magic_32x32.png",
+						"double-magic_32x32.png"
+					]
+				},
+				{
+					"Name": "Wallet",
+					"X": 383,
+					"Y": 0,
+					"Size": "34, 34",
+					"ImageCollection": [
+						"wallet-bw_32x32.png",
+						"wallet2_32x32.png",
+						"wallet3_32x32.png"
+					],
+					"Steps": [
+						"99",
+						"200",
+						"500"
+					],
+					"CountPosition": "1, 12"
+				},
+				{
+					"Name": "SOA",
+					"X": 264,
+					"Y": 41,
+					"ImageCollection": [
+						"stone-of-agony-bw_32x32.png",
+						"stone-of-agony_32x32.png"
+					]
+				},
+				{
+					"Name": "DD",
+					"X": 304,
+					"Y": 41,
+					"ImageCollection": [
+						"double-defense-bw_32x32.png",
+						"double-defense_32x32.png"
+					]
+				},
+				{
+					"Name": "GerudoCard",
+					"X": 344,
+					"Y": 41,
+					"ImageCollection": [
+						"gerudo-card-bw_32x32.png",
+						"gerudo-card_32x32.png"
+					]
+				}
+			]
+		},
+		{
+			"Name": "GoMode",
+			"X": 202,
+			"Y": 182,
+			"GoMode": [
+				{
+					"Name": "GoMode",
+					"X": 0,
+					"Y": 0,
+					"Size": "44, 44",
+					"Visible": "true",
+					"ImageCollection": [
+						"go-mode-bw_32x32.png",
+						"go-mode_32x32.png"
+					],
+					"BackgroundImage": "go-mode-background.png",
+					"BackgroundImageIntensity": "2.0"
+				}
+			]
+		}
+	]
+}
