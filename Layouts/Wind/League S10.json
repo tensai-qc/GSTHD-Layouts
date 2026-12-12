@@ -1052,8 +1052,8 @@
       "ImageCollection": [
         "gossip-stone-bw_32x32.png",
         "sold-out_32x32.png",
-        "key_32x32.png",
-        "bk_32x32.png",
+        "Keys/key.png",
+        "Keys/bk.png",
         "collected-skulltulas-v2_32x32.png"        
       ]
     },
@@ -1066,8 +1066,8 @@
       "ImageCollection": [
         "gossip-stone-bw_32x32.png",
         "sold-out_32x32.png",
-        "key_32x32.png",
-        "bk_32x32.png",
+        "Keys/key.png",
+        "Keys/bk.png",
         "collected-skulltulas-v2_32x32.png"        
       ]
     },
@@ -1080,8 +1080,8 @@
       "ImageCollection": [
         "gossip-stone-bw_32x32.png",
         "sold-out_32x32.png",
-        "key_32x32.png",
-        "bk_32x32.png",
+        "Keys/key.png",
+        "Keys/bk.png",
         "collected-skulltulas-v2_32x32.png"        
       ]
     },
@@ -1094,8 +1094,8 @@
       "ImageCollection": [
         "gossip-stone-bw_32x32.png",
         "sold-out_32x32.png",
-        "key_32x32.png",
-        "bk_32x32.png",
+        "Keys/key.png",
+        "Keys/bk.png",
         "collected-skulltulas-v2_32x32.png"        
       ]
     },
@@ -1108,8 +1108,8 @@
       "ImageCollection": [
         "gossip-stone-bw_32x32.png",
         "sold-out_32x32.png",
-        "key_32x32.png",
-        "bk_32x32.png",
+        "Keys/key.png",
+        "Keys/bk.png",
         "collected-skulltulas-v2_32x32.png"        
       ]
     },
@@ -1122,8 +1122,8 @@
       "ImageCollection": [
         "gossip-stone-bw_32x32.png",
         "sold-out_32x32.png",
-        "key_32x32.png",
-        "bk_32x32.png",
+        "Keys/key.png",
+        "Keys/bk.png",
         "collected-skulltulas-v2_32x32.png"        
       ]
     },
@@ -1136,8 +1136,8 @@
       "ImageCollection": [
         "gossip-stone-bw_32x32.png",
         "sold-out_32x32.png",
-        "key_32x32.png",
-        "bk_32x32.png",
+        "Keys/key.png",
+        "Keys/bk.png",
         "collected-skulltulas-v2_32x32.png"        
       ]
     },
@@ -1150,8 +1150,8 @@
       "ImageCollection": [
         "gossip-stone-bw_32x32.png",
         "sold-out_32x32.png",
-        "key_32x32.png",
-        "bk_32x32.png",
+        "Keys/key.png",
+        "Keys/bk.png",
         "collected-skulltulas-v2_32x32.png"      ]
     },
     {
@@ -1426,8 +1426,8 @@
       "GossipStoneImageCollection": [
         "gossip-stone-bw_32x32.png",
         "sold-out_32x32.png",
-        "key_32x32.png",
-        "bk_32x32.png",
+        "Keys/key.png",
+        "Keys/bk.png",
         "bottle-empty_32x32.png",
         "bottle-big-poe_32x32.png"
       ]
